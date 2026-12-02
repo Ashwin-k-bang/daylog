@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"515d8d7c-a4cf-4e94-80f8-2e36361c338b","title":"Aaro bus stop","cat":"Pishach 😊","t0":1796200526073,"u":1796200526073},
+"run":{"paused":true,"id":"e3b71030-11c9-44f9-833b-29a410fd6476","title":"Aaro bus stop","cat":"Pishach 😊","u":1796207082588},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -80,6 +80,7 @@
 {"id":"4f7d97d6-2100-4a60-bae4-65f9f1b13c07","title":"Cleaning","date":"2026-11-02","start":"09:43","end":"11:05","mins":82,"cat":"Timepass","u":1793597714393},
 {"id":"50131d2d-a4b0-43ee-aee9-d3e8b76136ff","title":"House clean +Maths FC","date":"2026-10-28","start":"07:30","end":"08:28","mins":58,"cat":"SSC","u":1793156319182},
 {"id":"50b3fa6c-7984-490d-afbb-3aa40b9685d1","title":"Maths FC","date":"2026-10-28","start":"13:17","end":"13:50","mins":33,"cat":"SSC","u":1793177333682},
+{"id":"515d8d7c-a4cf-4e94-80f8-2e36361c338b","title":"Aaro bus stop","date":"2026-12-02","start":"14:05","end":"15:54","mins":109,"cat":"Pishach 😊","u":1796207082572},
 {"id":"51ab2b5d-31fa-48ac-899c-556d7c6449bf","title":"hiding hiding at hiding at home","date":"2026-10-26","start":"11:11","end":"11:11","mins":1,"cat":"PlanA","u":1793240221812},
 {"id":"51bd94ed-f3a5-47b2-ac01-c34f47fcf3e5","title":"Aarohi Project","date":"2026-11-03","start":"12:12","end":"12:35","mins":23,"cat":"Timepass","u":1793689530511},
 {"id":"52077b3d-00d4-4a58-82d5-5fbdb2ac5494","title":"ML Numericals","date":"2026-11-14","start":"14:00","end":"14:28","mins":28,"cat":"College","u":1794657605874},
