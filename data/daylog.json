@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"a973c38b-7942-48f5-81fa-02c83dab4311","title":"SSC App build","cat":"SSC","t0":1796208201825,"u":1796208201825},
+"run":{"paused":true,"id":"b0919a70-a5b8-4ff6-bb5d-fe1e9ff1f30e","title":"SSC App build","cat":"SSC","u":1796209135298},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -160,6 +160,7 @@
 {"id":"a76658ed-896d-48d8-bef5-de8e8869e252","title":"Daa","date":"2026-11-17","start":"18:58","end":"19:47","mins":49,"cat":"College","u":1794925022740},
 {"id":"a7bb095c-6e08-487d-85c3-d13ee242ffb0","title":"Bai 🎯","date":"2026-11-22","start":"21:28","end":"22:43","mins":75,"cat":"College","u":1795367609953},
 {"id":"a877c0c8-a175-4583-8106-a3804a347473","title":"Bai assignment","date":"2026-10-27","start":"11:21","end":"12:21","mins":60,"cat":"PlanA","u":1793240221812},
+{"id":"a973c38b-7942-48f5-81fa-02c83dab4311","title":"SSC App build","date":"2026-12-02","start":"16:13","end":"16:28","mins":16,"cat":"SSC","u":1796209135296},
 {"id":"ab4831ff-cfbb-49c0-8b5d-ecc3f7167ba2","title":"ML END SEM completion","date":"2026-11-12","start":"21:30","end":"22:40","mins":70,"cat":"College","u":1794501387298},
 {"id":"abc76874-b3d4-412a-8f59-5e1269630261","title":"Angel      Netflix Netflix Netflix and Netflix and chill","date":"2026-10-26","start":"10:00","end":"10:30","mins":30,"cat":"PlanA","u":1793240221812},
 {"id":"ae3e30d7-ba10-46d3-9def-454678921c75","title":"RM","date":"2026-11-25","start":"09:45","end":"11:00","mins":75,"cat":"College","u":1795612224430},
