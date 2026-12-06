@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"fe6005d0-9343-4f32-8555-66498a19ea25","title":"Aaro and itwari","cat":"Pishach 😊","t0":1796554017635,"u":1796554017635},
+"run":{"none":true,"u":1796559577479},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -246,6 +246,7 @@
 {"id":"f94f3a42-f973-4ddb-86eb-86b8f2772b55","title":"Ml project + relationship podcast","date":"2026-10-27","start":"21:49","end":"22:37","mins":47,"cat":"College","u":1793120842366},
 {"id":"fa3d289d-46b7-4cae-b5c5-89a1d59c0f3d","title":"Newspaper","date":"2026-11-07","start":"07:18","end":"08:14","mins":57,"cat":"PlanA","u":1794019484206},
 {"id":"fc305fe3-b5b1-4c1a-bbe4-e15ccb8f8354","title":"Cleaning + quant fc","date":"2026-11-16","start":"08:29","end":"09:28","mins":59,"cat":"SSC","u":1794801492638},
+{"id":"fe6005d0-9343-4f32-8555-66498a19ea25","title":"Aaro and itwari","date":"2026-12-06","start":"16:16","end":"17:49","mins":93,"cat":"Pishach 😊","u":1796559577478},
 {"id":"fe8fc485-4561-4a4b-bf52-9038b5e201d6","title":"Get aaro","date":"2026-11-16","start":"12:22","end":"13:45","mins":83,"cat":"Pishach 😊","u":1794820495489},
 {"id":"fe9d11ce-06da-4cbf-b809-ab9b9cc44823","title":"RM retest prep","date":"2026-11-02","start":"15:28","end":"15:29","mins":1,"cat":"College","u":1793613790821},
 {"id":"fee77676-592c-47a5-b499-a084e574f8fd","title":"Cleaning + bath","date":"2026-11-15","start":"09:00","end":"10:30","mins":90,"cat":"","u":1794719978762},
