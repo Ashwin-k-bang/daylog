@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"66a273cd-a4f6-4b38-899e-ee62d18df897","title":"Percentage Lecture🎯","cat":"SSC","t0":1796643530246,"u":1796643565163},
+"run":{"paused":true,"id":"2cfff8d2-d0a2-44e4-a118-3fd2c5c4631a","title":"Percentage Lecture🎯","cat":"SSC","u":1796649717441},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -109,6 +109,7 @@
 {"id":"650b63ca-0703-4670-a785-a94fd388028f","title":"Eating","date":"2026-11-02","start":"14:45","end":"15:30","mins":45,"cat":"Timepass","u":1793612647814},
 {"id":"65cb6820-001c-4b6a-a2d3-4a4c1c2fc3d0","title":"Revise GenAI presentation","date":"2026-11-02","start":"11:05","end":"12:00","mins":55,"cat":"College","u":1793603978073},
 {"id":"65e6ca7e-6162-485c-bb32-7a5d81ddde9a","title":"Bai assihnment","date":"2026-10-27","start":"12:22","end":"13:39","mins":77,"cat":"PlanA","u":1793240221812},
+{"id":"66a273cd-a4f6-4b38-899e-ee62d18df897","title":"Percentage Lecture🎯","date":"2026-12-07","start":"17:08","end":"18:51","mins":103,"cat":"SSC","u":1796649717436},
 {"id":"66f0138b-ff7b-4ebb-9a24-3d3039b03bc7","title":"RM","date":"2026-11-24","start":"16:33","end":"17:06","mins":33,"cat":"College","u":1795520197696},
 {"id":"6838dcce-f4ff-4d9c-be3e-0bd0af7cd051","title":"SES","date":"2026-11-26","start":"16:30","end":"17:40","mins":70,"cat":"College","u":1795695011166},
 {"id":"6b28f3d9-a0ce-4bef-97f2-6c2ad78ea079","title":"aaro","date":"2026-11-15","start":"19:28","end":"19:40","mins":12,"cat":"Pishach 😊","u":1794751843125},
