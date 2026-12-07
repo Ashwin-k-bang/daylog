@@ -30,6 +30,7 @@
 {"id":"mwkq8ov7rd58t","type":"out","amount":100,"note":"Japenese","date":"2026-11-17","u":1794922043875},
 {"id":"mwkq960hxho6o","type":"out","amount":15,"note":"Aaro tea and xerox","date":"2026-11-17","u":1794922066097},
 {"id":"mwm4no3lgvowl","type":"out","amount":150,"note":"Aaro food","date":"2026-11-18","u":1795006723521},
-{"id":"mwm4nrz9l03fp","type":"out","amount":100,"note":"Underwear","date":"2026-11-18","u":1795006728549}
+{"id":"mwm4nrz9l03fp","type":"out","amount":100,"note":"Underwear","date":"2026-11-18","u":1795006728549},
+{"id":"mxd2669palvbj","type":"in","amount":2500,"note":"","date":"2026-12-07","u":1796635134781}
 ]
 }
