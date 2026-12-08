@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"1b8ae6df-1b9b-42aa-b1f9-1ec72a8ddc79","title":"Percentage Lecture  🎯","cat":"SSC","t0":1796714846835,"u":1796714846835},
+"run":{"paused":true,"id":"0bad271b-0b4f-4c83-b1a7-c964f04bacd0","title":"Percentage Lecture  🎯","cat":"SSC","u":1796719180775},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -26,6 +26,7 @@
 {"id":"159a934c-9477-4b59-aea0-766b44f62350","del":true,"u":1794651440330},
 {"id":"170802dc-cd80-483c-9ba6-01dfd52a08e5","title":"SSC App Build","date":"2026-12-02","start":"20:04","end":"20:54","mins":50,"cat":"SSC","u":1796225067963},
 {"id":"1939316a-942b-4f41-be10-a359b21f8422","title":"SES","date":"2026-11-01","start":"10:21","end":"11:12","mins":51,"cat":"College","u":1793511729853},
+{"id":"1b8ae6df-1b9b-42aa-b1f9-1ec72a8ddc79","title":"Percentage Lecture  🎯","date":"2026-12-08","start":"12:57","end":"14:09","mins":72,"cat":"SSC","u":1796719180774},
 {"id":"1d5e56d5-4be4-45a7-9853-748b24625c94","title":"RM paper tomorrow","date":"2026-11-03","start":"15:30","end":"16:51","mins":81,"cat":"College","u":1793704888079},
 {"id":"1f50c1d2-d8de-4f24-8874-fbe12e3dcdef","title":"Daylog application","date":"2026-10-27","start":"17:01","end":"17:05","mins":4,"cat":"PlanA","u":1793240221812},
 {"id":"204cde4f-8620-484e-98e2-4178ec7df371","title":"Average","date":"2026-12-03","start":"16:52","end":"18:22","mins":90,"cat":"SSC","u":1796302326394},
