@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"44dadc67-d7aa-4fc0-a188-c77521526d5f","title":"Percentage Lecture","cat":"SSC","t0":1796723296860,"u":1796723298017},
+"run":{"paused":true,"id":"a798e38c-a687-4951-9bfb-93b9a13eb58e","title":"Percentage Lecture","cat":"SSC","u":1796728739936},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -74,6 +74,7 @@
 {"id":"41b985ba-286e-4f0d-a4e9-4913d196b19b","title":"ML END SEM completion","date":"2026-11-12","start":"13:12","end":"14:15","mins":63,"cat":"College","u":1794496567432},
 {"id":"43ad7e14-e2bb-4a01-bbdd-507151ce4ff1","title":"Revise Software Development","date":"2026-11-01","start":"14:34","end":"15:00","mins":27,"cat":"SSC","u":1793525453408},
 {"id":"44d89b19-f3c5-4963-bf0f-4a1cb9885036","title":"Ml End Sem complete","date":"2026-11-11","start":"15:24","end":"15:32","mins":8,"cat":"College","u":1794391351410},
+{"id":"44dadc67-d7aa-4fc0-a188-c77521526d5f","title":"Percentage Lecture","date":"2026-12-08","start":"15:18","end":"16:48","mins":91,"cat":"SSC","u":1796728739931},
 {"id":"46d0ef82-5bb1-4c0d-8840-1a27176843a6","title":"Quant Formula","date":"2026-11-09","start":"08:24","end":"09:16","mins":51,"cat":"SSC","u":1794195969257},
 {"id":"4733909e-30df-4367-ae92-29ff643c1511","title":"Ses","date":"2026-11-01","start":"15:34","end":"16:05","mins":32,"cat":"College","u":1793529359866},
 {"id":"47615452-2d7a-4b14-81db-0bcc75384e59","title":"RM retest prep","date":"2026-11-02","start":"17:13","end":"17:35","mins":22,"cat":"College","u":1793621128462},
