@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"da552ec8-f072-4047-a7b6-23b20b12e853","title":"Percentage lecture   🎯","cat":"SSC","t0":1796811124240,"u":1796811124240},
+"run":{"paused":true,"id":"c245bdbd-789c-420f-8869-7af8050ad7cb","title":"Percentage lecture   🎯","cat":"SSC","u":1796811126145},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -222,6 +222,7 @@
 {"id":"d5dd1216-ab12-4fbc-b65a-f9a4c5ee05f4","title":"Quant","date":"2026-11-10","start":"16:21","end":"17:24","mins":62,"cat":"SSC","u":1794311651194},
 {"id":"d71ed0a6-d888-4252-81d0-953d11c12829","title":"Google Cloud","date":"2026-10-27","start":"20:23","end":"21:07","mins":44,"cat":"College","u":1793115432770},
 {"id":"d99804c2-6f78-4dd9-bcb3-c9b96992e3b7","title":"Ml end sem finish","date":"2026-11-13","start":"11:53","end":"13:09","mins":76,"cat":"College","u":1794555568582},
+{"id":"da552ec8-f072-4047-a7b6-23b20b12e853","title":"Percentage lecture   🎯","date":"2026-12-09","start":"15:42","end":"15:42","mins":1,"cat":"SSC","u":1796811126143},
 {"id":"da814a5e-bf56-4f59-98a6-801bcae9ffc7","title":"ses","date":"2026-11-01","start":"13:17","end":"14:33","mins":77,"cat":"College","u":1793523821909},
 {"id":"da9926ba-bd46-4f94-b065-46350d50a690","del":true,"u":1794498029720},
 {"id":"db2689a0-4709-40a6-8d49-fa44c5297443","title":"Aaro meet","date":"2026-11-16","start":"17:52","end":"20:47","mins":176,"cat":"Pishach 😊","u":1794842262293},
