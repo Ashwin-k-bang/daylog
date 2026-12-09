@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"3b41ee8d-e780-484f-99f6-f97bc4cf7208","title":"Percentage lecture","cat":"SSC","t0":1796820009826,"u":1796820009863},
+"run":{"paused":true,"id":"db58cffe-30c8-4c5b-8af7-a5e48ff5d16b","title":"Percentage lecture","cat":"SSC","u":1796822339575},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -65,6 +65,7 @@
 {"id":"3345ada1-1d69-4f92-948e-0bd72532e6b0","title":"Quant","date":"2026-11-23","start":"19:39","end":"19:54","mins":15,"cat":"SSC","u":1795443866481},
 {"id":"34abe480-0251-4a6c-bfaa-6ee117274a20","title":"SES","date":"2026-11-26","start":"11:39","end":"12:30","mins":51,"cat":"College","u":1795690780725},
 {"id":"34f86674-162b-43fb-b0fd-6423d23e3313","title":"Meditate","date":"2026-11-12","start":"09:06","end":"09:21","mins":15,"cat":"Health","u":1794455493159},
+{"id":"3b41ee8d-e780-484f-99f6-f97bc4cf7208","title":"Percentage lecture","date":"2026-12-09","start":"18:10","end":"18:48","mins":39,"cat":"SSC","u":1796822339568},
 {"id":"3b7c8f7e-8f16-4cb1-bb3f-ac418a675bed","title":"Amma meet","date":"2026-12-02","start":"18:42","end":"20:04","mins":82,"cat":"Timepass","u":1796222074680},
 {"id":"3d20e5de-2369-46d7-939e-0cdbe344c6b8","title":"Maths Quant","date":"2026-11-08","start":"10:25","end":"11:30","mins":65,"cat":"SSC","u":1794117610423},
 {"id":"3dd85df3-9f86-4f78-9777-1c8682572e3a","title":"Sleep + mas","date":"2026-11-15","start":"13:45","end":"14:45","mins":60,"cat":"Health","u":1794747422132},
