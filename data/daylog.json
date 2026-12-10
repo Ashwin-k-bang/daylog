@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"32834eff-aea9-4dce-8d8d-f79484e08151","title":"Percentage Lecture","cat":"SSC","t0":1796899252707,"u":1796899252707},
+"run":{"paused":true,"id":"f585fc73-7684-415d-a033-b93984b21a82","title":"Percentage Lecture","cat":"SSC","u":1796900276376},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -62,6 +62,7 @@
 {"id":"2fec20eb-1665-456b-8d3a-38117da1fe94","title":"ML Study","date":"2026-11-09","start":"13:31","end":"14:37","mins":66,"cat":"College","u":1794216007631},
 {"id":"313711ec-4f2c-4acb-bfa6-a71d7c69ec76","title":"College drive and maths fc","date":"2026-10-28","start":"09:22","end":"10:02","mins":40,"cat":"SSC","u":1793161936862},
 {"id":"3270f9db-f2a7-4450-9102-32da4c0855f0","title":"ML assignment TA2","date":"2026-11-07","start":"18:03","end":"18:30","mins":27,"cat":"College","u":1794065724474},
+{"id":"32834eff-aea9-4dce-8d8d-f79484e08151","title":"Percentage Lecture","date":"2026-12-10","start":"16:10","end":"16:27","mins":17,"cat":"SSC","u":1796900276374},
 {"id":"329b67cd-e23d-4ef7-ad68-71317596bd4d","title":"ML project submission","date":"2026-11-03","start":"09:06","end":"10:20","mins":74,"cat":"College","u":1793681429395},
 {"id":"3321e86c-6ce9-471c-b858-57b61d0b056a","del":true,"u":1794230515413},
 {"id":"3345ada1-1d69-4f92-948e-0bd72532e6b0","title":"Quant","date":"2026-11-23","start":"19:39","end":"19:54","mins":15,"cat":"SSC","u":1795443866481},
