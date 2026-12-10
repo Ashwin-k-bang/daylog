@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"cb36cf3f-fc7c-4133-802f-9f753ac55c34","title":"Percentage lecture 🎯","cat":"SSC","t0":1796883380229,"u":1796883380229},
+"run":{"paused":true,"id":"ccfb5248-c115-4f2d-96e2-b2bb98911152","title":"Percentage lecture","cat":"SSC","u":1796885745500},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -212,6 +212,7 @@
 {"id":"c6304a4b-f340-4d0c-ab7f-2e30a337b737","title":"Tired, resting","date":"2026-11-14","start":"14:34","end":"15:15","mins":40,"cat":"Timepass","u":1794649500133},
 {"id":"c7d188b7-576d-446e-bfa0-9c50994761e4","title":"Figuring out Note places","date":"2026-11-02","start":"08:53","end":"09:28","mins":34,"cat":"PlanA","u":1793591885016},
 {"id":"c8d806ab-fd1b-4af4-b066-d468ec762036","title":"Average 🎯","date":"2026-12-03","start":"13:53","end":"14:36","mins":43,"cat":"SSC","u":1796288805708},
+{"id":"cb36cf3f-fc7c-4133-802f-9f753ac55c34","title":"Percentage lecture","date":"2026-12-10","start":"11:46","end":"12:25","mins":39,"cat":"SSC","u":1796885745498},
 {"id":"cbf63576-2fa9-4a17-9186-f8298d68b531","title":"Sleep","date":"2026-10-27","start":"23:26","end":"07:30","mins":485,"cat":"PlanA","u":1793240221812},
 {"id":"cc2ca09f-76bc-4974-9011-975a5d360b8b","title":"SSC App build","date":"2026-12-06","start":"09:20","end":"10:23","mins":64,"cat":"SSC","u":1796532836215},
 {"id":"ccf29eb2-2021-43d2-aa7f-3b9092a4c61b","title":"Maths Quant","date":"2026-11-07","start":"13:30","end":"14:57","mins":87,"cat":"SSC","u":1794045002363},
