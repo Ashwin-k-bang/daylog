@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"f6e649a0-0ca9-4617-a0ee-6c644c1a86f0","title":"Percentage lecture","cat":"SSC","t0":1796885755150,"u":1796886928650},
+"run":{"paused":true,"id":"72ef753a-1560-4328-bade-f60d5ffc5da2","title":"Percentage lecture","cat":"SSC","u":1796887010931},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -259,6 +259,7 @@
 {"id":"f2b2e8ed-cddc-4aaa-b6de-c1f0887d40ca","title":"House Cleaning + bath + mandir","date":"2026-11-03","start":"10:21","end":"12:12","mins":111,"cat":"Timepass","u":1793688124676},
 {"id":"f2b71f8e-b1c8-4c23-ad78-81907f2816d7","title":"RM","date":"2026-11-24","start":"20:16","end":"21:00","mins":44,"cat":"College","u":1795535515651},
 {"id":"f340d522-84bb-4c4e-8dcd-85981502da04","title":"Running","date":"2026-11-15","start":"18:27","end":"19:28","mins":62,"cat":"Health","u":1794751123706},
+{"id":"f6e649a0-0ca9-4617-a0ee-6c644c1a86f0","title":"Percentage lecture","date":"2026-12-10","start":"12:25","end":"12:46","mins":21,"cat":"SSC","u":1796887010928},
 {"id":"f75609ae-5d43-44ca-9506-5d9201199c54","title":"ML Numericals","date":"2026-11-14","start":"15:47","end":"17:00","mins":73,"cat":"College","u":1794655834894},
 {"id":"f94f3a42-f973-4ddb-86eb-86b8f2772b55","title":"Ml project + relationship podcast","date":"2026-10-27","start":"21:49","end":"22:37","mins":47,"cat":"College","u":1793120842366},
 {"id":"fa3d289d-46b7-4cae-b5c5-89a1d59c0f3d","title":"Newspaper","date":"2026-11-07","start":"07:18","end":"08:14","mins":57,"cat":"PlanA","u":1794019484206},
