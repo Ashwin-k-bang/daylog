@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"9d5d2b30-302e-4623-ad26-e8d88f466d82","title":"Percentage Lecture 🎯","cat":"SSC","t0":1796915520742,"u":1796915520979},
+"run":{"paused":true,"id":"9c16f62a-9c3e-47db-aafc-c2e6aa54f89f","title":"Percentage Lecture 🎯","cat":"SSC","u":1796919867777},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -172,6 +172,7 @@
 {"id":"9acc53bc-beb0-4e6b-94ea-423a4b3301d0","title":"Daa","date":"2026-11-16","start":"23:30","end":"23:55","mins":25,"cat":"College","u":1794853444585},
 {"id":"9be79f8e-6b07-403a-bc06-a418f0122256","title":"Average 🎯","date":"2026-12-03","start":"14:40","end":"15:28","mins":48,"cat":"SSC","u":1796291893227},
 {"id":"9c5038e2-ed27-46c1-bff9-f09234c79cfa","title":"Eat and chill and mummy acchan talks","date":"2026-10-28","start":"16:45","end":"17:08","mins":23,"cat":"Timepass","u":1793187532387},
+{"id":"9d5d2b30-302e-4623-ad26-e8d88f466d82","title":"Percentage Lecture 🎯","date":"2026-12-10","start":"20:42","end":"21:54","mins":72,"cat":"SSC","u":1796919867772},
 {"id":"9d979948-c850-478a-bdda-d156d62a5703","title":"Percentage Revision","date":"2026-12-08","start":"10:48","end":"12:07","mins":79,"cat":"SSC","u":1796711850823},
 {"id":"9dcbb22c-4ce0-4124-9205-5d242aa0dfbf","title":"BAI","date":"2026-11-22","start":"09:23","end":"09:27","mins":4,"cat":"College","u":1795319859105},
 {"id":"a0064a06-c34a-456e-8949-783882b9dfb9","del":true,"u":1793699773335},
