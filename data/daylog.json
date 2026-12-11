@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"5fb06e5f-d4e6-479b-8f3f-0724e4118b56","title":"","cat":"SSC","t0":1796992312118,"u":1796992312118},
+"run":{"paused":true,"id":"9a65d1b4-f113-42fb-b89b-e035939ac48a","title":"","cat":"SSC","u":1796992313422},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -112,6 +112,7 @@
 {"id":"5d127909-333d-4e0a-bff3-05424362eb29","title":"cleaning and ready/ Ssc formulas fc","date":"2026-10-27","start":"07:13","end":"08:20","mins":67,"cat":"PlanA","u":1793240221812},
 {"id":"5dde41cb-2477-4978-bf2f-7784424d164e","title":"DAA  🎯","date":"2026-11-15","start":"17:01","end":"18:25","mins":84,"cat":"College","u":1794747322401},
 {"id":"5e19683b-7d17-4219-ba49-a9c09b8e4d90","title":"Maths Quant","date":"2026-11-07","start":"15:19","end":"16:28","mins":69,"cat":"SSC","u":1794049107393},
+{"id":"5fb06e5f-d4e6-479b-8f3f-0724e4118b56","title":"Untitled session","date":"2026-12-11","start":"18:01","end":"18:01","mins":1,"cat":"SSC","u":1796992313419},
 {"id":"5ff34055-70f5-419b-a404-8053ba7169e1","title":"Maths Quant","date":"2026-11-09","start":"21:41","end":"22:20","mins":38,"cat":"SSC","u":1794243013156},
 {"id":"60115cea-5f4a-4f53-ab83-df660f941da8","title":"sleep","date":"2026-11-09","start":"12:18","end":"13:31","mins":73,"cat":"Timepass","u":1794211265514},
 {"id":"60b59544-a42e-4acc-877b-e541e94dd2bd","title":"Average Practice","date":"2026-12-03","start":"10:59","end":"11:47","mins":48,"cat":"SSC","u":1796278664704},
