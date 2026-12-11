@@ -165,7 +165,7 @@
 {"id":"9098dba7-94fb-4a45-9877-60b9786b6401","title":"DAA Study","date":"2026-11-15","start":"14:45","end":"16:10","mins":85,"cat":"College","u":1794739241101},
 {"id":"90a7cb04-7c69-4cc0-a7e5-724e18c5e11f","title":"Google cloud","date":"2026-10-28","start":"17:10","end":"18:41","mins":91,"cat":"College","u":1793193073447},
 {"id":"90f9bcef-5f36-4955-a018-7e8a58c1768e","title":"Ml project","date":"2026-10-28","start":"14:20","end":"14:38","mins":18,"cat":"College","u":1793178508634},
-{"id":"92308f60-7fe7-43c8-b32c-a7a5a4c75c20","title":"Percentage lecture","date":"2026-12-11","start":"17:54","end":"17:55","mins":1,"cat":"SSC","u":1796992322182},
+{"id":"92308f60-7fe7-43c8-b32c-a7a5a4c75c20","del":true,"u":1796992325433},
 {"id":"93767735-7443-44ee-8845-4d54a898b76b","title":"Quant","date":"2026-11-10","start":"17:40","end":"18:41","mins":61,"cat":"SSC","u":1794316319879},
 {"id":"95b2daa8-89ae-4c98-95fc-6887f5e2b79e","del":true,"u":1793548852091},
 {"id":"96dc48a3-7fc0-4076-b11c-d3fa823f87f1","title":"Percentage lecture","date":"2026-12-10","start":"14:14","end":"15:27","mins":73,"cat":"SSC","u":1796896648050},
