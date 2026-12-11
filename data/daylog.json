@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"2721c0e9-ac40-42c0-90cb-bca79e219c6f","title":"Percentage Lecture","cat":"SSC","t0":1796971086995,"u":1796974038850},
+"run":{"paused":true,"id":"9aef7838-5d14-44d7-8526-a027b408b2f3","title":"Percentage Lecture","cat":"SSC","u":1796975230343},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -46,6 +46,7 @@
 {"id":"25738bfd-e494-4f1f-8fd8-3a3b1fe029e2","title":"Jacket","date":"2026-11-16","start":"13:45","end":"14:44","mins":59,"cat":"Timepass","u":1794820503149},
 {"id":"2644cab9-62c0-453c-a2c6-cac886d79753","title":"stupid family dinner (with tpoint)","date":"2026-11-13","start":"19:08","end":"21:45","mins":157,"cat":"Timepass","u":1794630085549},
 {"id":"26d39be7-c5c4-4e97-8d82-b19d6fe8bb87","title":"SES","date":"2026-11-26","start":"09:54","end":"10:53","mins":59,"cat":"College","u":1795670607825},
+{"id":"2721c0e9-ac40-42c0-90cb-bca79e219c6f","title":"Percentage Lecture","date":"2026-12-11","start":"12:08","end":"13:17","mins":69,"cat":"SSC","u":1796975230343},
 {"id":"272ea618-ab7b-448a-84a3-03e9e6bc2456","title":"Bai","date":"2026-11-21","start":"10:37","end":"11:30","mins":53,"cat":"College","u":1795279853462},
 {"id":"27b433d7-33d2-4c7f-8595-bd7bf233aca5","title":"Diwali Cleaning","date":"2026-11-02","start":"17:36","end":"20:44","mins":188,"cat":"Timepass","u":1793632468066},
 {"id":"2847cad6-f023-4ea1-bd06-9fe07a38d6dd","title":"Maths Quant","date":"2026-11-07","start":"21:17","end":"22:30","mins":73,"cat":"SSC","u":1794104275913},
