@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"6d881f7a-ec6c-4827-8af2-e5036cf9d722","title":"English (spot the error) 🎯","cat":"SSC","t0":1797074569956,"u":1797074580053},
+"run":{"none":true,"u":1797076728413},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -132,6 +132,7 @@
 {"id":"6c4b329b-157d-4eb8-963e-1e51be288fad","title":"Quant practice","date":"2026-11-04","start":"21:32","end":"22:40","mins":68,"cat":"SSC","u":1793812206658},
 {"id":"6c7bbd13-637e-4c94-b401-2fd869f984f1","title":"Quant practice","date":"2026-11-04","start":"19:24","end":"20:01","mins":37,"cat":"SSC","u":1793802677991},
 {"id":"6cfc94e0-2d1f-49f1-9505-4d3713861098","title":"House cleaning + FC","date":"2026-11-08","start":"08:23","end":"09:51","mins":87,"cat":"SSC","u":1794111663147},
+{"id":"6d881f7a-ec6c-4827-8af2-e5036cf9d722","title":"English (spot the error) 🎯","date":"2026-12-12","start":"16:52","end":"17:28","mins":36,"cat":"SSC","u":1797076728410},
 {"id":"6ff275e2-1574-42c2-86ae-400fce8daf30","title":"DAA","date":"2026-11-17","start":"10:16","end":"10:47","mins":30,"cat":"College","u":1794892627494},
 {"id":"70d5a55f-0f96-4b57-a2fe-57d8cfe1cc73","title":"Cleaning + Bath","date":"2026-11-04","start":"11:30","end":"12:23","mins":53,"cat":"Timepass","u":1793775235414},
 {"id":"72104012-f56a-4de7-bb3f-baef97261d82","title":"Chill","date":"2026-10-27","start":"14:47","end":"17:01","mins":134,"cat":"PlanA","u":1793240221812},
