@@ -35,7 +35,10 @@ input{background:var(--card);border:1px solid var(--line);border-radius:10px;pad
 .note{font-size:13px;color:var(--mute)}
 .nav input{text-align:center}
 .tot{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center;margin-top:14px}
-.tot b{font-size:22px;display:block;font-variant-numeric:tabular-nums}
+.hbig{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:center;margin-top:10px}
+.hbig b{font-size:clamp(28px,9vw,40px);display:block;font-variant-numeric:tabular-nums;line-height:1.15}
+.today{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:14px}
+.today b{font-variant-numeric:tabular-nums}
 .in{color:var(--in)}.out{color:var(--rec)}
 .seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
 .seg button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -57,17 +60,21 @@ h3{margin:0 0 8px;font-size:16px}
   <a id="syncb" href="daylog.html#sync">Sync</a>
 </header>
 <main>
+  <section class="card hero">
+    <div class="note" id="mlabel" style="text-align:center;font-weight:600;letter-spacing:.04em;text-transform:uppercase"></div>
+    <div class="hbig"><div><b class="in" id="min">0</b><span class="note">Earned</span></div><div><b class="out" id="mout">0</b><span class="note">Spent</span></div></div>
+    <div class="note" id="mnet" style="text-align:center;margin-top:10px"></div>
+    <div class="today"><span class="note">Today</span><span><span class="note">Earned</span> <b class="in" id="tin">0</b></span><span><span class="note">Spent</span> <b class="out" id="tout">0</b></span></div>
+  </section>
   <section class="card">
     <div class="row nav"><button id="prev" aria-label="Previous day">&lsaquo;</button><input type="date" id="date" aria-label="Day"><button id="next" aria-label="Next day">&rsaquo;</button><button id="today">Today</button></div>
-    <div class="tot"><div><b class="in" id="tin">0</b><span class="note">Income</span></div><div><b class="out" id="tout">0</b><span class="note">Spent</span></div><div><b id="tnet">0</b><span class="note">Net</span></div></div>
-    <div class="note" id="mo" style="text-align:center;margin-top:12px"></div>
   </section>
   <section class="card">
     <div class="seg"><button id="bOut" class="on">Spent</button><button id="bIn">Income</button></div>
     <div class="row"><input id="amt" type="number" inputmode="decimal" min="0" step="any" placeholder="Amount ₹" aria-label="Amount"><input id="note" placeholder="Note (optional)" aria-label="Note"></div>
     <button class="pri" id="add">Add</button>
   </section>
-  <section class="card"><h3>Entries</h3><div id="list"></div></section>
+  <section class="card"><h3>Entries <span class="note" id="dsum"></span></h3><div id="list"></div></section>
   <section class="card"><h3>Recent days</h3><div id="days"></div></section>
 </main>
 
@@ -178,11 +185,15 @@ const sum=(a,t)=>a.filter(e=>e.type===t).reduce((s,e)=>s+e.amount,0);
 function render(){
   $('#date').value=day;
   $('#bOut').classList.toggle('on',type==='out');$('#bIn').classList.toggle('on',type==='in');
-  const de=L.filter(e=>e.date===day),i=sum(de,'in'),o=sum(de,'out');
-  $('#tin').textContent=rs(i);$('#tout').textContent=rs(o);
-  $('#tnet').textContent=rs(i-o);$('#tnet').className=i-o<0?'out':'in';
-  const me=L.filter(e=>e.date.slice(0,7)===day.slice(0,7));
-  $('#mo').textContent='This month: '+rs(sum(me,'in'))+' in, '+rs(sum(me,'out'))+' spent, net '+rs(sum(me,'in')-sum(me,'out'));
+  const de=L.filter(e=>e.date===day);
+  const now=new Date(),tk=ymd(now),mk=tk.slice(0,7); // current calendar month and today, independent of the day being viewed
+  const me=L.filter(e=>e.date.slice(0,7)===mk),te=L.filter(e=>e.date===tk);
+  const mi=sum(me,'in'),mo=sum(me,'out');
+  $('#dsum').textContent='· '+parseD(day).toLocaleDateString(undefined,{day:'numeric',month:'short'})+': '+rs(sum(de,'in'))+' in, '+rs(sum(de,'out'))+' spent';
+  $('#mlabel').textContent=now.toLocaleDateString(undefined,{month:'long',year:'numeric'});
+  $('#min').textContent=rs(mi);$('#mout').textContent=rs(mo);
+  $('#mnet').textContent='Net '+(mi-mo<0?'−':'')+rs(Math.abs(mi-mo))+' this month';
+  $('#tin').textContent=rs(sum(te,'in'));$('#tout').textContent=rs(sum(te,'out'));
   $('#list').innerHTML=de.length?de.sort((a,b)=>b.u-a.u).map(e=>`<div class="ent ${e.type}"><div class="m">${esc(e.note||(e.type==='in'?'Income':'Spent'))}</div><b class="${e.type}">${e.type==='in'?'+':'−'}${rs(e.amount)}</b><button data-d="${esc(e.id)}" aria-label="Delete entry">×</button></div>`).join(''):'<p class="note">Nothing logged for this day.</p>';
   let h='';for(let k=0;k<14;k++){const d=ymd(addD(new Date(),-k)),x=L.filter(e=>e.date===d),n=sum(x,'in')-sum(x,'out');
     h+=`<button class="dayb" data-g="${d}"><span>${k===0?'Today':parseD(d).toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short'})}</span><span class="${n<0?'out':'in'}">${x.length?rs(n):'–'}</span></button>`}
