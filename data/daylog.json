@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"766764fd-ad6d-4b0a-9c20-d4181afc5ebc","title":"percentage revision 🎯","cat":"SSC","t0":1797072447781,"u":1797072447781},
+"run":{"none":true,"u":1797074554713},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -140,6 +140,7 @@
 {"id":"7440b41f-ea78-4a91-b50c-d59f4c44569c","title":"ML End Sem Completion","date":"2026-11-13","start":"17:51","end":"18:56","mins":64,"cat":"College","u":1794576360652},
 {"id":"749029a7-8118-48df-a070-a1099859a613","title":"English","date":"2026-12-08","start":"23:07","end":"01:00","mins":113,"cat":"SSC","u":1796758231017},
 {"id":"753f911f-d0d0-468e-858a-9d0e62f85985","title":"Paper","date":"2026-10-29","start":"07:47","end":"07:52","mins":5,"cat":"PlanA","u":1793240548205},
+{"id":"766764fd-ad6d-4b0a-9c20-d4181afc5ebc","title":"percentage revision 🎯","date":"2026-12-12","start":"16:17","end":"16:52","mins":35,"cat":"SSC","u":1797074554712},
 {"id":"77c86054-33bc-42f8-b5c1-bc93b05124a2","title":"SES assignment + Breaking bad","date":"2026-10-27","start":"18:31","end":"19:02","mins":31,"cat":"College","u":1793107940233},
 {"id":"77d7c2b9-495b-41ce-842e-1e26b8a4df24","title":"Ml End Sem complete","date":"2026-11-11","start":"17:46","end":"18:56","mins":70,"cat":"College","u":1794403605866},
 {"id":"78b9a5ad-6789-41af-9de5-a188a2fe1be0","title":"Percentage practice 🎯 + English Practice","date":"2026-12-11","start":"20:45","end":"22:15","mins":90,"cat":"SSC","u":1797007508307},
