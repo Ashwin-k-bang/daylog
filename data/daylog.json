@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"paused":true,"id":"41defa6c-3310-4ef8-b859-79fea828e67c","title":"percentage revision 🎯","cat":"SSC","u":1797059623678},
+"run":{"id":"33ecdaee-a194-4965-8ac3-23aae221e4f2","title":"percentage revision 🎯","cat":"SSC","t0":1797065461748,"u":1797065461748},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -93,6 +93,7 @@
 {"id":"4c5f2206-3712-4ee2-91c2-011066778024","title":"BAI assisgnment","date":"2026-10-27","start":"10:07","end":"10:48","mins":41,"cat":"PlanA","u":1793240221812},
 {"id":"4c8633ec-8e12-4976-8ef5-91f6aae4561b","title":"Meditation 15mins","date":"2026-11-02","start":"09:28","end":"09:43","mins":15,"cat":"PlanA","u":1793592812665},
 {"id":"4f7d97d6-2100-4a60-bae4-65f9f1b13c07","title":"Cleaning","date":"2026-11-02","start":"09:43","end":"11:05","mins":82,"cat":"Timepass","u":1793597714393},
+{"id":"4fa227ba-7e89-47fd-8e07-855345666c1a","title":"percentage revision 🎯","date":"2026-12-12","start":"14:21","end":"14:21","mins":1,"cat":"SSC","u":1797065460983},
 {"id":"50131d2d-a4b0-43ee-aee9-d3e8b76136ff","title":"House clean +Maths FC","date":"2026-10-28","start":"07:30","end":"08:28","mins":58,"cat":"SSC","u":1793156319182},
 {"id":"50b3fa6c-7984-490d-afbb-3aa40b9685d1","title":"Maths FC","date":"2026-10-28","start":"13:17","end":"13:50","mins":33,"cat":"SSC","u":1793177333682},
 {"id":"515d8d7c-a4cf-4e94-80f8-2e36361c338b","title":"bus stop","date":"2026-12-02","start":"14:05","end":"15:54","mins":109,"cat":"Pishach 😊","u":1796208185463},
