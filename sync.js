@@ -2,7 +2,12 @@
    Loaded by daylog.html and category.html.
    Data lives in the repo at data/daylog.json and is read/written through the GitHub API. */
 
-const DL_VER='v6';
+const DL_VER='v7';
+/* A Daylog day runs from 03:00 to 02:59 the next morning. DAY_H is the hour a new day begins. */
+const DAY_H=3;
+const dayShift=d=>new Date(d.getTime()-DAY_H*36e5);   // a moment -> a Date on the Daylog day it belongs to
+const dkey=d=>ymd(dayShift(d));                        // 'YYYY-MM-DD' of the Daylog day for that moment
+const offMin=m=>((m-DAY_H*60)%1440+1440)%1440;         // clock minutes -> minutes since 03:00 (0..1439)
 /* Built-in access token: every device uses it automatically, so no sync setup is ever needed. A token saved in a device's settings still takes priority. */
 const DEFAULT_TOKEN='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';
 /* ----- helpers ----- */

@@ -64,7 +64,7 @@ button:hover{border-color:var(--acc)}
   <section class="card"><h3 style="margin:0">Logged in this category</h3><div id="list"></div></section>
 </main>
 
-<script src="sync.js?v=6"></script>
+<script src="sync.js?v=7"></script>
 <script>
 let name=new URLSearchParams(location.search).get('c')||'';
 const theme=localStorage.getItem('dl-theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
@@ -95,14 +95,14 @@ function live(){ // the task running right now, with its time, if it belongs to 
 function tickLive(){const r=activeRun(),c=$('#clk');if(r&&r.cat===name&&c){c.textContent=clock(Date.now()-r.t0);document.title=`${c.textContent} · ${name}`}}
 function render(){
   header();live();
-  const today=ymd(new Date()),ws=ymd(addD(new Date(),-((new Date().getDay()+6)%7)));
+  const nd=dayShift(new Date()),today=ymd(nd),ws=ymd(addD(nd,-((nd.getDay()+6)%7)));
   const sum=f=>list.filter(f).reduce((a,e)=>a+e.mins,0);
   $('#stats').innerHTML=[['Today',fmt(sum(e=>e.date===today))],['This week',fmt(sum(e=>e.date>=ws))],['All time',fmt(sum(()=>true))],['Sessions',list.length]]
     .map(([k,v])=>`<div><b>${v}</b><span class="note">${k}</span></div>`).join('');
   const days=[...new Set(list.map(e=>e.date))].sort().reverse();
   let h='';
   days.slice(0,shown).forEach(d=>{
-    const l=list.filter(e=>e.date===d).sort((a,b)=>b.start.localeCompare(a.start));
+    const l=list.filter(e=>e.date===d).sort((a,b)=>offMin(tmin(b.start))-offMin(tmin(a.start)));
     h+=`<div class="gh"><span>${parseD(d).toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short',year:'numeric'})}</span><span>${fmt(l.reduce((a,e)=>a+e.mins,0))}</span></div>`+
       l.map(e=>`<div class="ent" style="--c:${col(e.cat)}"><div><b>${esc(e.title)}</b><small>${e.start} to ${e.end}</small></div><div class="r">${fmt(e.mins)}</div></div>`).join('');
   });
