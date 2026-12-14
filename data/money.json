@@ -45,6 +45,7 @@
 {"id":"mxlys9rpgv3oo","type":"in","amount":100,"note":"Amma gave","date":"2026-12-13","u":1797173642870},
 {"id":"mxmtsqr7cdcmd","type":"out","amount":40,"note":"Aaro flowers","date":"2026-12-14","u":1797225732979},
 {"id":"mxmtsupw5xqww","type":"out","amount":25,"note":"Limcee","date":"2026-12-14","u":1797225738116},
-{"id":"mxn0u31rvz0bj","del":true,"u":1797237604172}
+{"id":"mxn0u31rvz0bj","del":true,"u":1797237604172},
+{"id":"mxn0vy4kairdr","type":"out","amount":144,"note":"Haldiram aarO pastry sev","date":"2026-12-14","u":1797237639812}
 ]
 }
