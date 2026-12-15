@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"07ef70a1-d112-4c56-8539-103571ffc8f4","title":"Profit and Loss lecture","cat":"SSC","t0":1797329556055,"u":1797329556055},
+"run":{"paused":true,"id":"b6f6546c-5dd4-4b3a-b4f6-abac50508828","title":"Profit and Loss lecture","cat":"SSC","u":1797332141873},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -15,6 +15,7 @@
 {"id":"0549b62c-3777-48c4-a632-4e37fa2ea8d9","title":"Ml End Sem complete","date":"2026-11-11","start":"16:09","end":"17:19","mins":71,"cat":"College","u":1794397794116},
 {"id":"060469ed-8f39-4c3c-83a8-5b63f029489e","title":"Aaro meet study","date":"2026-11-17","start":"14:54","end":"14:54","mins":1,"cat":"Pishach 😊","u":1794907457908},
 {"id":"06561f28-2eb5-4efd-b540-5ac3a8243667","title":"Aaro talk","date":"2026-10-27","start":"21:07","end":"21:16","mins":9,"cat":"Timepass","u":1793115992917},
+{"id":"07ef70a1-d112-4c56-8539-103571ffc8f4","title":"Profit and Loss lecture","date":"2026-12-15","start":"15:42","end":"16:25","mins":43,"cat":"SSC","u":1797332141872},
 {"id":"09ef3c0f-92cc-4481-b8bd-5bdd9e468e67","title":"College study + Music","date":"2026-11-15","start":"12:50","end":"13:43","mins":53,"cat":"College","u":1794730389396},
 {"id":"0a16209f-0b94-44d8-998b-0fff34d57a4c","title":"Percentage lecture","date":"2026-12-09","start":"12:45","end":"13:50","mins":65,"cat":"SSC","u":1796804415336},
 {"id":"0a571a56-dae3-4246-9b03-fbc052c327b2","title":"Percentage Lecture","date":"2026-12-11","start":"14:09","end":"15:26","mins":76,"cat":"SSC","u":1796982988729},
