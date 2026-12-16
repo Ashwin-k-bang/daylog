@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"654d175e-0fbb-4bd1-aaae-e94fd79cd94b","title":"Profit and loss practice 🎯","cat":"SSC","t0":1797435631427,"u":1797435638020},
+"run":{"none":true,"u":1797439850431},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -128,6 +128,7 @@
 {"id":"63736f14-b8b7-478a-9eb3-a61f6815511f","title":"Percentage lecture   🎯","date":"2026-12-09","start":"15:14","end":"15:42","mins":27,"cat":"SSC","u":1796811124096},
 {"id":"63a0bf0e-2f48-4bce-bbaa-d9b37b39dd71","title":"Test Analysis 🎯","date":"2026-12-13","start":"13:22","end":"14:33","mins":71,"cat":"SSC","u":1797152624975},
 {"id":"650b63ca-0703-4670-a785-a94fd388028f","title":"Eating","date":"2026-11-02","start":"14:45","end":"15:30","mins":45,"cat":"Timepass","u":1793612647814},
+{"id":"654d175e-0fbb-4bd1-aaae-e94fd79cd94b","title":"Profit and loss practice 🎯","date":"2026-12-16","start":"21:10","end":"22:20","mins":70,"cat":"SSC","u":1797439850430},
 {"id":"65cb6820-001c-4b6a-a2d3-4a4c1c2fc3d0","title":"Revise GenAI presentation","date":"2026-11-02","start":"11:05","end":"12:00","mins":55,"cat":"College","u":1793603978073},
 {"id":"65e6ca7e-6162-485c-bb32-7a5d81ddde9a","title":"Bai assihnment","date":"2026-10-27","start":"12:22","end":"13:39","mins":77,"cat":"PlanA","u":1793240221812},
 {"id":"66a273cd-a4f6-4b38-899e-ee62d18df897","title":"Percentage Lecture🎯","date":"2026-12-07","start":"17:08","end":"18:51","mins":103,"cat":"SSC","u":1796649717436},
