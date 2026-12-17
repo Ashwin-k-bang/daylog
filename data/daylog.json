@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"6278c5d5-2536-4f4f-a78d-e2a160dee7ab","title":"Speed = Distance / Time Lecture 🎯","cat":"SSC","t0":1797518506968,"u":1797518513953},
+"run":{"paused":true,"id":"2521c085-24f8-42a3-b862-be26e6a02010","title":"Speed = Distance / Time Lecture 🎯","cat":"SSC","u":1797524021600},
 "entries":[
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
 {"id":"00c65ca3-16d7-4c41-a258-cfe9e989e013","title":"GenAi","date":"2026-11-28","start":"12:44","end":"14:00","mins":76,"cat":"College","u":1795858020232},
@@ -126,6 +126,7 @@
 {"id":"60115cea-5f4a-4f53-ab83-df660f941da8","title":"sleep","date":"2026-11-09","start":"12:18","end":"13:31","mins":73,"cat":"Timepass","u":1794211265514},
 {"id":"60b59544-a42e-4acc-877b-e541e94dd2bd","title":"Average Practice","date":"2026-12-03","start":"10:59","end":"11:47","mins":48,"cat":"SSC","u":1796278664704},
 {"id":"61d2467f-be14-480d-a9e5-0b5232304dc7","title":"AS work","date":"2026-11-03","start":"17:14","end":"17:25","mins":11,"cat":"Pishach 😊","u":1793706926806},
+{"id":"6278c5d5-2536-4f4f-a78d-e2a160dee7ab","title":"Speed = Distance / Time Lecture 🎯","date":"2026-12-17","start":"20:11","end":"21:43","mins":92,"cat":"SSC","u":1797524021598},
 {"id":"63736f14-b8b7-478a-9eb3-a61f6815511f","title":"Percentage lecture   🎯","date":"2026-12-09","start":"15:14","end":"15:42","mins":27,"cat":"SSC","u":1796811124096},
 {"id":"63a0bf0e-2f48-4bce-bbaa-d9b37b39dd71","title":"Test Analysis 🎯","date":"2026-12-13","start":"13:22","end":"14:33","mins":71,"cat":"SSC","u":1797152624975},
 {"id":"650b63ca-0703-4670-a785-a94fd388028f","title":"Eating","date":"2026-11-02","start":"14:45","end":"15:30","mins":45,"cat":"Timepass","u":1793612647814},
