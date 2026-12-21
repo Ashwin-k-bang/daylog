@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"933ed616-3712-48b4-9d30-29da21990a6e","title":"Speed lecture 🎯","cat":"SSC","t0":1797835063583,"u":1797835063583},
+"run":{"paused":true,"id":"cd5d54cc-c1de-451b-acb3-f9867ba8341e","title":"Speed lecture 🎯","cat":"SSC","u":1797837765455},
 "entries":[
 {"id":"0024603d-41cd-4dff-9b8c-20b35b32eacd","title":"Polity","date":"2026-12-20","start":"22:54","end":"23:45","mins":51,"cat":"SSC","u":1797790526454},
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
@@ -195,6 +195,7 @@
 {"id":"90d82c0a-5a1b-4a56-ae73-4909c7aab2fc","title":"Test","date":"2026-12-13","start":"12:16","end":"13:14","mins":58,"cat":"SSC","u":1797148367071},
 {"id":"90f9bcef-5f36-4955-a018-7e8a58c1768e","title":"Ml project","date":"2026-10-28","start":"14:20","end":"14:38","mins":18,"cat":"College","u":1793178508634},
 {"id":"92308f60-7fe7-43c8-b32c-a7a5a4c75c20","del":true,"u":1796992325433},
+{"id":"933ed616-3712-48b4-9d30-29da21990a6e","title":"Speed lecture 🎯","date":"2026-12-21","start":"12:07","end":"12:52","mins":45,"cat":"SSC","u":1797837765447},
 {"id":"93767735-7443-44ee-8845-4d54a898b76b","title":"Quant","date":"2026-11-10","start":"17:40","end":"18:41","mins":61,"cat":"SSC","u":1794316319879},
 {"id":"95b2daa8-89ae-4c98-95fc-6887f5e2b79e","del":true,"u":1793548852091},
 {"id":"965e902f-23c4-403b-8a0d-4bbfa2fba6e1","title":"percentage revision","date":"2026-12-12","start":"14:21","end":"14:53","mins":32,"cat":"SSC","u":1797067427688},
