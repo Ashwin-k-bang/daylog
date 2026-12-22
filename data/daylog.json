@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"4ec0485e-ca3a-412e-93af-8e4ac9eac74f","title":"Speed lecture practice","cat":"SSC","t0":1797962089775,"u":1797962089775},
+"run":{"none":true,"u":1797964941126},
 "entries":[
 {"id":"0024603d-41cd-4dff-9b8c-20b35b32eacd","title":"Polity","date":"2026-12-20","start":"22:54","end":"23:45","mins":51,"cat":"SSC","u":1797790526454},
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
@@ -105,6 +105,7 @@
 {"id":"4c5248b3-7bb9-4a4d-9bc9-3843f381a9f4","title":"DAA","date":"2026-11-17","start":"23:18","end":"10:27","mins":4989,"cat":"College","u":1795237057659},
 {"id":"4c5f2206-3712-4ee2-91c2-011066778024","title":"BAI assisgnment","date":"2026-10-27","start":"10:07","end":"10:48","mins":41,"cat":"PlanA","u":1793240221812},
 {"id":"4c8633ec-8e12-4976-8ef5-91f6aae4561b","title":"Meditation 15mins","date":"2026-11-02","start":"09:28","end":"09:43","mins":15,"cat":"PlanA","u":1793592812665},
+{"id":"4ec0485e-ca3a-412e-93af-8e4ac9eac74f","title":"Speed lecture practice","date":"2026-12-22","start":"23:24","end":"00:12","mins":48,"cat":"SSC","u":1797964941123},
 {"id":"4f7d97d6-2100-4a60-bae4-65f9f1b13c07","title":"Cleaning","date":"2026-11-02","start":"09:43","end":"11:05","mins":82,"cat":"Timepass","u":1793597714393},
 {"id":"4fa227ba-7e89-47fd-8e07-855345666c1a","del":true,"u":1797065467007},
 {"id":"50131d2d-a4b0-43ee-aee9-d3e8b76136ff","title":"House clean +Maths FC","date":"2026-10-28","start":"07:30","end":"08:28","mins":58,"cat":"SSC","u":1793156319182},
