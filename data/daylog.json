@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"0560b99e-eb52-45ac-9858-e7665aa0a2d9","title":"Speed question Practice 🎯","cat":"SSC","t0":1797924245507,"u":1797924245507},
+"run":{"none":true,"u":1797924274122},
 "entries":[
 {"id":"0024603d-41cd-4dff-9b8c-20b35b32eacd","title":"Polity","date":"2026-12-20","start":"22:54","end":"23:45","mins":51,"cat":"SSC","u":1797790526454},
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
@@ -15,6 +15,7 @@
 {"id":"04533078-c90c-46dc-98be-cdd7fff569c1","title":"Quant","date":"2026-11-02","start":"21:29","end":"22:34","mins":64,"cat":"SSC","u":1793639061449},
 {"id":"050bc7d3-846a-4d1c-90d1-f250da233203","title":"Google cloud","date":"2026-10-28","start":"21:10","end":"21:28","mins":18,"cat":"College","u":1793203111192},
 {"id":"0549b62c-3777-48c4-a632-4e37fa2ea8d9","title":"Ml End Sem complete","date":"2026-11-11","start":"16:09","end":"17:19","mins":71,"cat":"College","u":1794397794116},
+{"id":"0560b99e-eb52-45ac-9858-e7665aa0a2d9","title":"Speed question Practice 🎯","date":"2026-12-22","start":"12:54","end":"12:54","mins":1,"cat":"SSC","u":1797924274118},
 {"id":"060469ed-8f39-4c3c-83a8-5b63f029489e","title":"Aaro meet study","date":"2026-11-17","start":"14:54","end":"14:54","mins":1,"cat":"Pishach 😊","u":1794907457908},
 {"id":"06561f28-2eb5-4efd-b540-5ac3a8243667","title":"Aaro talk","date":"2026-10-27","start":"21:07","end":"21:16","mins":9,"cat":"Timepass","u":1793115992917},
 {"id":"07ef70a1-d112-4c56-8539-103571ffc8f4","title":"Profit and Loss lecture","date":"2026-12-15","start":"15:42","end":"16:25","mins":43,"cat":"SSC","u":1797332141872},
