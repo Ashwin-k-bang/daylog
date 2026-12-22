@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"c9474175-8afc-4ce6-a6e2-c67e5892f296","title":"speed lecture","cat":"SSC","t0":1797924325064,"u":1797924325064},
+"run":{"paused":true,"id":"11448f0d-6cbb-421f-b18b-2d18296e6468","title":"speed lecture","cat":"SSC","u":1797925506394},
 "entries":[
 {"id":"0024603d-41cd-4dff-9b8c-20b35b32eacd","title":"Polity","date":"2026-12-20","start":"22:54","end":"23:45","mins":51,"cat":"SSC","u":1797790526454},
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
@@ -263,6 +263,7 @@
 {"id":"c7d188b7-576d-446e-bfa0-9c50994761e4","title":"Figuring out Note places","date":"2026-11-02","start":"08:53","end":"09:28","mins":34,"cat":"PlanA","u":1793591885016},
 {"id":"c813cf04-0d00-4f52-bc5b-949355ea2b3a","title":"Tp","date":"2026-12-16","start":"14:38","end":"18:00","mins":202,"cat":"Pishach 😊","u":1797426590864},
 {"id":"c8d806ab-fd1b-4af4-b066-d468ec762036","title":"Average 🎯","date":"2026-12-03","start":"13:53","end":"14:36","mins":43,"cat":"SSC","u":1796288805708},
+{"id":"c9474175-8afc-4ce6-a6e2-c67e5892f296","title":"speed lecture","date":"2026-12-22","start":"12:55","end":"13:15","mins":20,"cat":"SSC","u":1797925506390},
 {"id":"c94fcf3e-4398-4a0e-9b36-6f6176bf664a","del":true,"u":1797871700935},
 {"id":"c9cd7554-60d9-4191-958b-911e35f9eee0","title":"Test Analysis","date":"2026-12-13","start":"22:31","end":"22:32","mins":2,"cat":"SSC","u":1797181378432},
 {"id":"cb36cf3f-fc7c-4133-802f-9f753ac55c34","title":"Percentage lecture","date":"2026-12-10","start":"11:46","end":"12:25","mins":39,"cat":"SSC","u":1796885745498},
