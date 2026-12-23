@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"f5d7d9cc-e113-475a-abf7-5bf2f324b8fb","title":"Fundamental Rights","cat":"SSC","t0":1798048899054,"u":1798048899054},
+"run":{"paused":true,"id":"35c46fcc-5f2c-4e63-9bc8-5e081cac87cf","title":"Fundamental Rights","cat":"SSC","u":1798049714760},
 "entries":[
 {"id":"0024603d-41cd-4dff-9b8c-20b35b32eacd","title":"Polity","date":"2026-12-20","start":"22:54","end":"23:45","mins":51,"cat":"SSC","u":1797790526454},
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
@@ -335,6 +335,7 @@
 {"id":"f348ffec-7b8e-4aa5-8d9d-6aea207af589","title":"Speed lecture","date":"2026-12-21","start":"14:45","end":"15:30","mins":45,"cat":"SSC","u":1797862030686},
 {"id":"f44beb4c-a077-4949-af8d-650b9af1e81d","title":"Profit and loss lecture and practice 🎯","date":"2026-12-16","start":"18:40","end":"20:16","mins":96,"cat":"SSC","u":1797432398174},
 {"id":"f52d1581-b5b2-4c57-8fe5-0d558dce5883","title":"Profit and Loss lecture","date":"2026-12-14","start":"16:05","end":"17:07","mins":62,"cat":"SSC","u":1797248233148},
+{"id":"f5d7d9cc-e113-475a-abf7-5bf2f324b8fb","title":"Fundamental Rights","date":"2026-12-23","start":"23:31","end":"23:45","mins":14,"cat":"SSC","u":1798049714751},
 {"id":"f6e649a0-0ca9-4617-a0ee-6c644c1a86f0","title":"Percentage lecture","date":"2026-12-10","start":"12:25","end":"12:46","mins":21,"cat":"SSC","u":1796887010928},
 {"id":"f75609ae-5d43-44ca-9506-5d9201199c54","title":"ML Numericals","date":"2026-11-14","start":"15:47","end":"17:00","mins":73,"cat":"College","u":1794655834894},
 {"id":"f94f3a42-f973-4ddb-86eb-86b8f2772b55","title":"Ml project + relationship podcast","date":"2026-10-27","start":"21:49","end":"22:37","mins":47,"cat":"College","u":1793120842366},
