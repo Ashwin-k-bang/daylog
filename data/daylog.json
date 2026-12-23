@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"7dfb496f-57aa-494c-ba30-c9e6da64ddd7","title":"Speed lecture","cat":"SSC","t0":1798011629599,"u":1798011629599},
+"run":{"none":true,"u":1798012809942},
 "entries":[
 {"id":"0024603d-41cd-4dff-9b8c-20b35b32eacd","title":"Polity","date":"2026-12-20","start":"22:54","end":"23:45","mins":51,"cat":"SSC","u":1797790526454},
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
@@ -174,6 +174,7 @@
 {"id":"7b532a68-6248-4486-add4-beb0bf7a271e","title":"SES","date":"2026-11-25","start":"21:30","end":"23:11","mins":101,"cat":"College","u":1795628518411},
 {"id":"7d3c9133-0638-48da-909c-ca5558aeb0d6","title":"Untitled session","date":"2026-11-16","start":"22:10","end":"23:12","mins":62,"cat":"College","u":1794850973415},
 {"id":"7db0b3ac-791e-4e8d-8623-8553005fac22","title":"Percentage lecture","date":"2026-12-09","start":"20:37","end":"21:09","mins":32,"cat":"SSC","u":1796830763363},
+{"id":"7dfb496f-57aa-494c-ba30-c9e6da64ddd7","title":"Speed lecture","date":"2026-12-23","start":"13:10","end":"13:30","mins":20,"cat":"SSC","u":1798012809939},
 {"id":"7e03c7ee-2905-4911-b97d-6561c22a25e6","title":"Bai","date":"2026-11-21","start":"22:20","end":"22:47","mins":27,"cat":"College","u":1795281475711},
 {"id":"7f59c150-ef03-44ae-a0b0-d1810a83c3cb","title":"RM paper tomorrow","date":"2026-11-03","start":"20:26","end":"21:44","mins":78,"cat":"College","u":1793722498258},
 {"id":"80a5d764-ca6a-411e-8f89-2a7069321bd4","title":"Percentage lecture   🎯","date":"2026-12-09","start":"16:13","end":"17:23","mins":70,"cat":"SSC","u":1796817209081},
