@@ -254,7 +254,7 @@
 {"id":"b95bdc98-7923-4ff6-bcbc-f4ed3c36d7e3","title":"Fundamental rights","date":"2026-12-22","start":"21:13","end":"22:27","mins":73,"cat":"SSC","u":1797958630194},
 {"id":"bada31b6-c5f7-43fa-8821-680e42115a9d","title":"DAA","date":"2026-11-16","start":"20:47","end":"21:53","mins":66,"cat":"College","u":1794846229567},
 {"id":"bd24f2e4-c8e1-45d6-8c45-6f1f26907228","title":"RM paper revise","date":"2026-11-04","start":"09:26","end":"10:10","mins":44,"cat":"College","u":1793769183371},
-{"id":"bd7a5a30-704a-431d-b5f6-6504412d39fc","title":"Ratio and Proportion Lecture","date":"2026-12-24","start":"10:43","end":"10:43","mins":1,"cat":"SSC","u":1798089189770},
+{"id":"bd7a5a30-704a-431d-b5f6-6504412d39fc","del":true,"u":1798089194261},
 {"id":"be018e3e-a6b2-4acb-84df-c78a7719418a","title":"Google cloud","date":"2026-10-28","start":"20:46","end":"20:58","mins":12,"cat":"College","u":1793201316100},
 {"id":"beca0026-630e-4afe-aa18-15edbb9200c1","del":true,"u":1793112810337},
 {"id":"bf0660e8-9fef-4ce2-836d-7fa6b5940612","title":"College going + cubes learning","date":"2026-10-29","start":"10:22","end":"23:00","mins":758,"cat":"SSC","u":1793276458780},
