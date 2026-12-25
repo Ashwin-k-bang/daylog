@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"71e74b16-878d-4900-a60b-1f9b5b3387bd","title":"Fundamental Rights","cat":"SSC","t0":1798216757299,"u":1798216757299},
+"run":{"paused":true,"id":"4880dc0f-5273-46bb-87fe-25337c02b71d","title":"Fundamental Rights","cat":"SSC","u":1798221244098},
 "entries":[
 {"id":"0024603d-41cd-4dff-9b8c-20b35b32eacd","title":"Polity","date":"2026-12-20","start":"22:54","end":"23:45","mins":51,"cat":"SSC","u":1797790526454},
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
@@ -154,6 +154,7 @@
 {"id":"6f741391-f11f-43b1-9d82-27c1c4248962","title":"Speed Time and Distance Lecture","date":"2026-12-19","start":"15:28","end":"15:55","mins":27,"cat":"SSC","u":1797675905449},
 {"id":"6ff275e2-1574-42c2-86ae-400fce8daf30","title":"DAA","date":"2026-11-17","start":"10:16","end":"10:47","mins":30,"cat":"College","u":1794892627494},
 {"id":"70d5a55f-0f96-4b57-a2fe-57d8cfe1cc73","title":"Cleaning + Bath","date":"2026-11-04","start":"11:30","end":"12:23","mins":53,"cat":"Timepass","u":1793775235414},
+{"id":"71e74b16-878d-4900-a60b-1f9b5b3387bd","title":"Fundamental Rights","date":"2026-12-25","start":"22:09","end":"23:24","mins":75,"cat":"SSC","u":1798221244093},
 {"id":"72104012-f56a-4de7-bb3f-baef97261d82","title":"Chill","date":"2026-10-27","start":"14:47","end":"17:01","mins":134,"cat":"PlanA","u":1793240221812},
 {"id":"73766470-3ca4-46f7-87d8-0126e026004a","title":"ML END SEM Completion","date":"2026-11-13","start":"16:19","end":"16:53","mins":34,"cat":"College","u":1794568996714},
 {"id":"73f9a79e-5f39-4e5b-8847-9301b931d2e0","title":"REVISION SOFTWARE","date":"2026-11-01","start":"22:35","end":"23:35","mins":60,"cat":"PlanA","u":1793556311249},
