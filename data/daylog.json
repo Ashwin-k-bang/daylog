@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"6830f782-76bf-467f-a643-7a07f2866699","title":"Ratio and Proportion lecture","cat":"SSC","t0":1798298094049,"u":1798298097583},
+"run":{"none":true,"u":1798300472635},
 "entries":[
 {"id":"0024603d-41cd-4dff-9b8c-20b35b32eacd","title":"Polity","date":"2026-12-20","start":"22:54","end":"23:45","mins":51,"cat":"SSC","u":1797790526454},
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
@@ -146,6 +146,7 @@
 {"id":"65e6ca7e-6162-485c-bb32-7a5d81ddde9a","title":"Bai assihnment","date":"2026-10-27","start":"12:22","end":"13:39","mins":77,"cat":"PlanA","u":1793240221812},
 {"id":"66a273cd-a4f6-4b38-899e-ee62d18df897","title":"Percentage Lecture🎯","date":"2026-12-07","start":"17:08","end":"18:51","mins":103,"cat":"SSC","u":1796649717436},
 {"id":"66f0138b-ff7b-4ebb-9a24-3d3039b03bc7","title":"RM","date":"2026-11-24","start":"16:33","end":"17:06","mins":33,"cat":"College","u":1795520197696},
+{"id":"6830f782-76bf-467f-a643-7a07f2866699","title":"Ratio and Proportion lecture","date":"2026-12-26","start":"20:44","end":"21:24","mins":40,"cat":"SSC","u":1798300472626},
 {"id":"6838dcce-f4ff-4d9c-be3e-0bd0af7cd051","title":"SES","date":"2026-11-26","start":"16:30","end":"17:40","mins":70,"cat":"College","u":1795695011166},
 {"id":"6b28f3d9-a0ce-4bef-97f2-6c2ad78ea079","title":"aaro","date":"2026-11-15","start":"19:28","end":"19:40","mins":12,"cat":"Pishach 😊","u":1794751843125},
 {"id":"6bde894a-0ed7-4bf8-82cc-acf5ad0639e3","title":"Speed Time and Distance lecutre 🎯","date":"2026-12-18","start":"18:37","end":"19:10","mins":34,"cat":"SSC","u":1797601242003},
