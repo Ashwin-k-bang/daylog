@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"177d9d9d-b600-4530-be8c-90b28075ad7e","title":"Test analysis","cat":"SSC","t0":1798540774132,"u":1798540774132},
+"run":{"none":true,"u":1798544603104},
 "entries":[
 {"id":"0024603d-41cd-4dff-9b8c-20b35b32eacd","title":"Polity","date":"2026-12-20","start":"22:54","end":"23:45","mins":51,"cat":"SSC","u":1797790526454},
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
@@ -35,6 +35,7 @@
 {"id":"11c9082e-e8cc-4843-bf18-384eea741c88","del":true,"u":1794642424368},
 {"id":"159a934c-9477-4b59-aea0-766b44f62350","del":true,"u":1794651440330},
 {"id":"170802dc-cd80-483c-9ba6-01dfd52a08e5","title":"SSC App Build","date":"2026-12-02","start":"20:04","end":"20:54","mins":50,"cat":"SSC","u":1796225067963},
+{"id":"177d9d9d-b600-4530-be8c-90b28075ad7e","title":"Test analysis","date":"2026-12-29","start":"16:09","end":"17:13","mins":64,"cat":"SSC","u":1798544603092},
 {"id":"17de1a06-2edc-4201-91a5-eaa1e773276b","title":"percentage revision 🎯","date":"2026-12-12","start":"11:33","end":"12:43","mins":71,"cat":"SSC","u":1797059623669},
 {"id":"1939316a-942b-4f41-be10-a359b21f8422","title":"SES","date":"2026-11-01","start":"10:21","end":"11:12","mins":51,"cat":"College","u":1793511729853},
 {"id":"1b8ae6df-1b9b-42aa-b1f9-1ec72a8ddc79","title":"Percentage Lecture  🎯","date":"2026-12-08","start":"12:57","end":"14:09","mins":72,"cat":"SSC","u":1796719180774},
