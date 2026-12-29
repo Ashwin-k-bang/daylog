@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"084985c3-1667-4289-a58c-8c0f0ecb668a","title":"Number system Lecutre","cat":"SSC","t0":1798562126202,"u":1798562126202},
+"run":{"none":true,"u":1798563511443},
 "entries":[
 {"id":"0024603d-41cd-4dff-9b8c-20b35b32eacd","title":"Polity","date":"2026-12-20","start":"22:54","end":"23:45","mins":51,"cat":"SSC","u":1797790526454},
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
@@ -20,6 +20,7 @@
 {"id":"060469ed-8f39-4c3c-83a8-5b63f029489e","title":"Aaro meet study","date":"2026-11-17","start":"14:54","end":"14:54","mins":1,"cat":"Pishach 😊","u":1794907457908},
 {"id":"06561f28-2eb5-4efd-b540-5ac3a8243667","title":"Aaro talk","date":"2026-10-27","start":"21:07","end":"21:16","mins":9,"cat":"Timepass","u":1793115992917},
 {"id":"07ef70a1-d112-4c56-8539-103571ffc8f4","title":"Profit and Loss lecture","date":"2026-12-15","start":"15:42","end":"16:25","mins":43,"cat":"SSC","u":1797332141872},
+{"id":"084985c3-1667-4289-a58c-8c0f0ecb668a","title":"Number system Lecutre","date":"2026-12-29","start":"22:05","end":"22:28","mins":23,"cat":"SSC","u":1798563511441},
 {"id":"09ef3c0f-92cc-4481-b8bd-5bdd9e468e67","title":"College study + Music","date":"2026-11-15","start":"12:50","end":"13:43","mins":53,"cat":"College","u":1794730389396},
 {"id":"0a16209f-0b94-44d8-998b-0fff34d57a4c","title":"Percentage lecture","date":"2026-12-09","start":"12:45","end":"13:50","mins":65,"cat":"SSC","u":1796804415336},
 {"id":"0a571a56-dae3-4246-9b03-fbc052c327b2","title":"Percentage Lecture","date":"2026-12-11","start":"14:09","end":"15:26","mins":76,"cat":"SSC","u":1796982988729},
