@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"f9896d05-0f7d-4392-8efd-1a54dd41eaeb","title":"number system lecture 🎯","cat":"SSC","t0":1798621787208,"u":1798621787208},
+"run":{"paused":true,"id":"ae4b7faa-af75-49f9-a8d2-8508256750c3","title":"number system lecture 🎯","cat":"SSC","u":1798623416937},
 "entries":[
 {"id":"0024603d-41cd-4dff-9b8c-20b35b32eacd","title":"Polity","date":"2026-12-20","start":"22:54","end":"23:45","mins":51,"cat":"SSC","u":1797790526454},
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
@@ -356,6 +356,7 @@
 {"id":"f6e649a0-0ca9-4617-a0ee-6c644c1a86f0","title":"Percentage lecture","date":"2026-12-10","start":"12:25","end":"12:46","mins":21,"cat":"SSC","u":1796887010928},
 {"id":"f75609ae-5d43-44ca-9506-5d9201199c54","title":"ML Numericals","date":"2026-11-14","start":"15:47","end":"17:00","mins":73,"cat":"College","u":1794655834894},
 {"id":"f94f3a42-f973-4ddb-86eb-86b8f2772b55","title":"Ml project + relationship podcast","date":"2026-10-27","start":"21:49","end":"22:37","mins":47,"cat":"College","u":1793120842366},
+{"id":"f9896d05-0f7d-4392-8efd-1a54dd41eaeb","title":"number system lecture 🎯","date":"2026-12-30","start":"14:39","end":"15:06","mins":27,"cat":"SSC","u":1798623416934},
 {"id":"fa3d289d-46b7-4cae-b5c5-89a1d59c0f3d","title":"Newspaper","date":"2026-11-07","start":"07:18","end":"08:14","mins":57,"cat":"PlanA","u":1794019484206},
 {"id":"fc305fe3-b5b1-4c1a-bbe4-e15ccb8f8354","title":"Cleaning + quant fc","date":"2026-11-16","start":"08:29","end":"09:28","mins":59,"cat":"SSC","u":1794801492638},
 {"id":"fe6005d0-9343-4f32-8555-66498a19ea25","title":"Aaro and itwari","date":"2026-12-06","start":"16:16","end":"17:00","mins":44,"cat":"Pishach 😊","u":1796559590720},
