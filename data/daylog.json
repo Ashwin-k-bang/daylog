@@ -286,7 +286,7 @@
 {"id":"c5c5ff4d-7fcf-4a98-8317-eb436f867b9d","title":"ML Numericals","date":"2026-11-14","start":"10:13","end":"11:23","mins":70,"cat":"College","u":1794636546880},
 {"id":"c628b753-097f-470e-bf9e-d8d7a79e98c6","title":"Quant FC making","date":"2026-11-07","start":"09:42","end":"10:40","mins":58,"cat":"SSC","u":1794028230168},
 {"id":"c6304a4b-f340-4d0c-ab7f-2e30a337b737","title":"Tired, resting","date":"2026-11-14","start":"14:34","end":"15:15","mins":40,"cat":"Timepass","u":1794649500133},
-{"id":"c6e20c0d-5ed7-40d1-b241-49170a306ef2","title":"Number System Lecture","date":"2026-12-31","start":"16:41","end":"16:49","mins":8,"cat":"SSC","u":1798715981537},
+{"id":"c6e20c0d-5ed7-40d1-b241-49170a306ef2","del":true,"u":1798715988900},
 {"id":"c7d188b7-576d-446e-bfa0-9c50994761e4","title":"Figuring out Note places","date":"2026-11-02","start":"08:53","end":"09:28","mins":34,"cat":"PlanA","u":1793591885016},
 {"id":"c813cf04-0d00-4f52-bc5b-949355ea2b3a","title":"Tp","date":"2026-12-16","start":"14:38","end":"18:00","mins":202,"cat":"Pishach 😊","u":1797426590864},
 {"id":"c8d806ab-fd1b-4af4-b066-d468ec762036","title":"Average 🎯","date":"2026-12-03","start":"13:53","end":"14:36","mins":43,"cat":"SSC","u":1796288805708},
