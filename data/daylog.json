@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"45345957-c413-457b-9a95-6817b2122ac3","title":"Quant Practice 🎯","cat":"SSC","t0":1798702643869,"u":1798702643869},
+"run":{"none":true,"u":1798706870667},
 "entries":[
 {"id":"0024603d-41cd-4dff-9b8c-20b35b32eacd","title":"Polity","date":"2026-12-20","start":"22:54","end":"23:45","mins":51,"cat":"SSC","u":1797790526454},
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
@@ -101,6 +101,7 @@
 {"id":"43ad7e14-e2bb-4a01-bbdd-507151ce4ff1","title":"Revise Software Development","date":"2026-11-01","start":"14:34","end":"15:00","mins":27,"cat":"SSC","u":1793525453408},
 {"id":"44d89b19-f3c5-4963-bf0f-4a1cb9885036","title":"Ml End Sem complete","date":"2026-11-11","start":"15:24","end":"15:32","mins":8,"cat":"College","u":1794391351410},
 {"id":"44dadc67-d7aa-4fc0-a188-c77521526d5f","title":"Percentage Lecture","date":"2026-12-08","start":"15:18","end":"16:48","mins":91,"cat":"SSC","u":1796728739931},
+{"id":"45345957-c413-457b-9a95-6817b2122ac3","title":"Quant Practice 🎯","date":"2026-12-31","start":"13:07","end":"14:17","mins":70,"cat":"SSC","u":1798706870660},
 {"id":"465738b9-d276-4fec-8c65-2a02be3f482b","title":"Number system lecture 🎯","date":"2026-12-30","start":"11:24","end":"12:52","mins":88,"cat":"SSC","u":1798615350624},
 {"id":"46d0ef82-5bb1-4c0d-8840-1a27176843a6","title":"Quant Formula","date":"2026-11-09","start":"08:24","end":"09:16","mins":51,"cat":"SSC","u":1794195969257},
 {"id":"4733909e-30df-4367-ae92-29ff643c1511","title":"Ses","date":"2026-11-01","start":"15:34","end":"16:05","mins":32,"cat":"College","u":1793529359866},
