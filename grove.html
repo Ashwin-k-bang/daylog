@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050505">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>Grove · Daylog</title>
+<style>
+:root{--bg:#050505;--card:#0F0E0B;--ink:#F7EDD0;--mute:#A8996F;--line:#2C2512;--acc:#FFB800;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Avenir Next","Segoe UI",system-ui,sans-serif;padding:0 env(safe-area-inset-right) 40px env(safe-area-inset-left)}
+header{display:flex;align-items:center;gap:12px;padding:calc(12px + env(safe-area-inset-top)) 16px 12px;border-bottom:1px solid var(--line)}
+header a{color:inherit;text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 14px;font-weight:600}
+h1{font-size:22px;margin:0}
+main{max-width:880px;margin:auto;padding:16px;display:grid;gap:16px}
+main>*{min-width:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+h2{font-size:16px;margin:0 0 12px;display:flex;justify-content:space-between;gap:8px}
+h2 span{color:var(--mute);font-weight:400;font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;color:var(--mute);font-size:12px}
+.stats b{display:block;font-size:24px;color:var(--ink)}
+@media(max-width:560px){.stats{grid-template-columns:1fr 1fr}}
+.tabs{display:flex;gap:6px;margin-bottom:8px}
+button{font:inherit;color:var(--mute);cursor:pointer;background:none;border:1px solid var(--line);border-radius:99px;padding:7px 14px;min-height:40px}
+button.on{background:var(--acc);border-color:var(--acc);color:#1a1200;font-weight:700}
+#land{border-radius:14px;overflow:hidden;background:radial-gradient(120% 90% at 50% 0%,#2a2350 0%,#121026 55%,#0a0914 100%)}
+#land svg{display:block;width:100%;height:auto;max-height:70vh}
+#info{min-height:22px;color:var(--mute);font-size:13px;text-align:center;margin-top:8px}
+.bar{height:8px;background:#ffffff14;border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#F59E0B,#FDE68A)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px}
+.sp,.bd{border:1px solid var(--line);border-radius:14px;padding:10px;text-align:center;font-size:13px}
+.sp svg{width:76px;height:91px;display:block;margin:auto}
+.sp.lock svg{filter:brightness(0) invert(.22)}
+.sp small,.bd small{display:block;color:var(--mute);font-size:11px}
+.bd em{font-style:normal;font-size:28px;display:block}
+.bd:not(.done) em{filter:grayscale(1);opacity:.35}
+.bd.done{border-color:var(--acc);background:#ffb80012}
+.bd .bar{height:4px;margin-top:6px}
+.fly{animation:fly 3s ease-in-out infinite alternate}
+@keyframes fly{from{opacity:.15;transform:translateY(4px)}to{opacity:1;transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.fly{animation:none}}
+</style>
+</head>
+<body>
+<header><a href="daylog.html">&larr; Daylog</a><h1>Your Grove</h1></header>
+<main>
+  <div class="stats" id="stats"></div>
+  <section class="card">
+    <div class="tabs" id="tabs"><button data-r="today">Today</button><button data-r="week">Week</button><button data-r="month">Month</button><button data-r="all">All time</button></div>
+    <div id="land"></div><div id="info" aria-live="polite"></div>
+  </section>
+  <section class="card" id="next"></section>
+  <section class="card"><h2>Tree collection <span id="cCount"></span></h2><div class="grid" id="coll"></div></section>
+  <section class="card"><h2>Badges <span id="bCount"></span></h2><div class="grid" id="badges"></div></section>
+  <p id="rules" style="color:var(--mute);font-size:13px;text-align:center"></p>
+</main>
+<script src="sync.js?v=7"></script>
+<script src="grove.js?v=1"></script>
+<script>
+let G,range=localStorage.getItem('dl-grange')||'week';
+const hrs=m=>m<60?m+'m':Math.floor(m/60)+'h'+(m%60?' '+m%60+'m':'');
+function inRange(){
+  const now=dayShift(new Date()),k=ymd(now);
+  const from={today:k,week:ymd(addD(now,-((now.getDay()+6)%7))),month:k.slice(0,8)+'01',all:''}[range];
+  return G.trees.filter(t=>t.e.date>=from);
+}
+function land(trees){
+  const n=Math.max(4,Math.ceil(Math.sqrt(trees.length))),W=80,H=40,D=34;
+  const width=n*W+40,top=110,height=n*H+top+D+30,cx=width/2;
+  const at=(i,j)=>[cx+(i-j)*W/2,top+(i+j)*H/2];
+  // each tree keeps a scattered but stable spot
+  const cells=Array.from({length:n*n},(_,i)=>i).sort((a,b)=>Grove.hash('c'+a)-Grove.hash('c'+b));
+  const used=new Map(trees.map((t,i)=>[cells[i],t]));
+  const L=at(0,n),R=at(n,0),B=at(n,n),T=at(0,0);
+  let out=`<polygon points="${L} ${B} ${B[0]},${B[1]+D} ${L[0]},${L[1]+D}" fill="#6B4226"/><polygon points="${B} ${R} ${R[0]},${R[1]+D} ${B[0]},${B[1]+D}" fill="#4A2C18"/><polygon points="${T} ${R} ${B} ${L}" fill="#4F8F3A"/>`;
+  for(let s=0;s<=2*n-2;s++)for(let i=0;i<n;i++){const j=s-i;if(j<0||j>=n)continue;
+    const[x,y]=at(i,j);
+    out+=`<polygon points="${x},${y} ${x+W/2},${y+H/2} ${x},${y+H} ${x-W/2},${y+H/2}" fill="${(i+j)%2?'#5B9E42':'#66AA4A'}"/>`;
+  }
+  // trees drawn after the ground, back to front
+  [...used].sort(([a],[b])=>(a%n+Math.floor(a/n))-(b%n+Math.floor(b/n))).forEach(([c,t])=>{
+    const[x,y]=at(c%n,Math.floor(c/n)),k=[.7,.82,.95,1.12][t.tier];
+    out+=`<g data-i="${G.trees.indexOf(t)}" transform="translate(${x-50*k},${y+H/2+3-112*k}) scale(${k})" style="cursor:pointer">${Grove.svg(t.s).replace(/^<svg[^>]*>|<\/svg>$/g,'')}</g>`;
+  });
+  for(let i=0;i<14;i++){const h=Grove.hash('f'+i);out+=`<circle class="fly" style="animation-delay:-${(h%30)/10}s" cx="${h%width}" cy="${(h>>>9)%(height*.7)}" r="2.2" fill="#FDE68A"/>`}
+  return `<svg viewBox="0 0 ${width} ${height}" aria-label="${trees.length} trees">${out}</svg>`;
+}
+function draw(){
+  const t=inRange(),mins=t.reduce((a,x)=>a+x.mins,0);
+  document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.r===range));
+  $('#stats').innerHTML=[[G.streak+' 🔥','day streak (best '+G.best+')'],[hrs(G.today),'today, goal '+hrs(Grove.GOAL)],[G.trees.length,'trees grown'],[Math.floor(G.total/60)+'h','total focus']].map(([b,s])=>`<div><b>${b}</b>${s}</div>`).join('');
+  $('#land').innerHTML=land(t);
+  $('#info').textContent=t.length?`${t.length} trees, ${hrs(mins)}. Tap a tree to see its session.`:`Bare ground for now. A ${Grove.MIN}-minute session plants the first tree.`;
+  const n=G.next,h=G.total/60;
+  $('#next').innerHTML=n?`<h2>Next unlock: ${n.name} <span>${Math.ceil(n.need-h)}h to go</span></h2><div class="bar"><i style="width:${h/n.need*100}%"></i></div>`:'<h2>Every tree is unlocked</h2>';
+  const count={};G.trees.forEach(x=>count[x.s.name]=(count[x.s.name]||0)+1);
+  $('#cCount').textContent=G.got.size+' / '+Grove.SPECIES.length;
+  $('#coll').innerHTML=Grove.SPECIES.map(s=>{const c=count[s.name],locked=!c&&s.need*60>G.total,tier=Grove.TIERS[s.tier];
+    return `<div class="sp${c?'':' lock'}">${Grove.svg(s)}<b>${locked?'???':s.name}</b><small>${tier.name} · ${tier.min}m+</small><small>${c?'grown ×'+c:locked?'unlocks at '+s.need+'h':'unlocked, not grown yet'}</small></div>`}).join('');
+  $('#bCount').textContent=G.badges.filter(b=>b.done).length+' / '+G.badges.length;
+  $('#badges').innerHTML=G.badges.map(b=>`<div class="bd${b.done?' done':''}"><em>${b.icon}</em><b>${b.name}</b><small>${b.how}</small>${b.done?'':`<div class="bar"><i style="width:${b.have/b.need*100}%"></i></div><small>${b.have} / ${b.need}</small>`}</div>`).join('');
+  $('#rules').textContent=`Sessions of ${Grove.MIN} minutes or more grow a tree. Longer sessions grow grander ones. ${Grove.SKIP.join(', ')} does not count. One session counts up to ${Grove.CAP/60} hours.`;
+}
+$('#tabs').onclick=e=>{if(e.target.dataset.r){range=e.target.dataset.r;localStorage.setItem('dl-grange',range);draw()}};
+$('#land').onclick=e=>{const g=e.target.closest('[data-i]');if(!g)return;const t=G.trees[g.dataset.i];
+  $('#info').textContent=`${t.s.name}: "${t.e.title}" · ${t.e.cat} · ${hrs(t.e.mins)} · ${t.e.date}`};
+let seen='';
+async function load(){const all=await dbAll(),today=dkey(new Date()),sig=today+JSON.stringify(all.map(e=>[e.id,e.u]));
+  if(sig===seen)return;seen=sig;G=Grove.compute(all,today);draw()}
+openDB().then(async()=>{await load();Sync.on(load);Sync.start(5000)});
+</script>
+</body>
+</html>
