@@ -2,7 +2,7 @@
 "v":1,
 "cats":{"":"#64748B","Bussiness":"#EA580C","College":"#8B5CF6","Health":"#16A34A","Pishach 😊":"#06B6D4","PlanA":"#64748B","SSC":"#2F6FED","Timepass":"#F59E0B"},
 "catDel":{"Chill":{"u":1793240221812,"gone":true},"College":{"u":1793105883118,"gone":false},"Other":{"u":1793105952258,"gone":true},"Personal":{"u":1793105907608,"gone":true},"Pishach":{"u":1793706920900,"gone":true},"Pishach 😊":{"u":1793706920900,"gone":false},"PlanA":{"u":1793240221812,"gone":false},"SSC":{"u":1793105870562,"gone":false},"Study":{"u":1793105883118,"gone":true},"Timepass":{"u":1793105907608,"gone":false},"Work":{"u":1793105862748,"gone":true},"ssc":{"u":1793105870562,"gone":true}},
-"run":{"id":"7b678035-91bf-4ae2-8cd4-52670b0c3102","title":"Number System Lecture","cat":"SSC","t0":1798811310685,"u":1798811311237},
+"run":{"paused":true,"id":"fe903242-5df9-4a53-9e9a-dfe51bc54600","title":"Number System Lecture","cat":"SSC","u":1798813852039},
 "entries":[
 {"id":"0024603d-41cd-4dff-9b8c-20b35b32eacd","title":"Polity","date":"2026-12-20","start":"22:54","end":"23:45","mins":51,"cat":"SSC","u":1797790526454},
 {"id":"00689530-6a6e-4e43-b55c-c586b8441f05","title":"Running","date":"2026-11-14","start":"19:01","end":"19:45","mins":44,"cat":"Health","u":1794667965560},
@@ -184,6 +184,7 @@
 {"id":"78fb036e-a028-4b26-aa8e-9745216829ef","title":"SSC APP build","date":"2026-12-06","start":"10:57","end":"11:31","mins":34,"cat":"SSC","u":1796536898243},
 {"id":"7969f80b-ce26-4f33-bd64-08f2a2e2e426","title":"Quant practice","date":"2026-11-04","start":"17:53","end":"18:58","mins":66,"cat":"SSC","u":1793798937297},
 {"id":"7b532a68-6248-4486-add4-beb0bf7a271e","title":"SES","date":"2026-11-25","start":"21:30","end":"23:11","mins":101,"cat":"College","u":1795628518411},
+{"id":"7b678035-91bf-4ae2-8cd4-52670b0c3102","title":"Number System Lecture","date":"2027-01-01","start":"19:18","end":"20:00","mins":42,"cat":"SSC","u":1798813852038},
 {"id":"7d3c9133-0638-48da-909c-ca5558aeb0d6","title":"Untitled session","date":"2026-11-16","start":"22:10","end":"23:12","mins":62,"cat":"College","u":1794850973415},
 {"id":"7db0b3ac-791e-4e8d-8623-8553005fac22","title":"Percentage lecture","date":"2026-12-09","start":"20:37","end":"21:09","mins":32,"cat":"SSC","u":1796830763363},
 {"id":"7dfb496f-57aa-494c-ba30-c9e6da64ddd7","title":"Speed lecture","date":"2026-12-23","start":"13:10","end":"13:30","mins":20,"cat":"SSC","u":1798012809939},
