@@ -184,7 +184,7 @@
 {"id":"78fb036e-a028-4b26-aa8e-9745216829ef","title":"SSC APP build","date":"2026-12-06","start":"10:57","end":"11:31","mins":34,"cat":"SSC","u":1796536898243},
 {"id":"7969f80b-ce26-4f33-bd64-08f2a2e2e426","title":"Quant practice","date":"2026-11-04","start":"17:53","end":"18:58","mins":66,"cat":"SSC","u":1793798937297},
 {"id":"7b532a68-6248-4486-add4-beb0bf7a271e","title":"SES","date":"2026-11-25","start":"21:30","end":"23:11","mins":101,"cat":"College","u":1795628518411},
-{"id":"7b678035-91bf-4ae2-8cd4-52670b0c3102","title":"Number System Lecture","date":"2027-01-01","start":"19:18","end":"20:00","mins":42,"cat":"SSC","u":1798813852038},
+{"id":"7b678035-91bf-4ae2-8cd4-52670b0c3102","del":true,"u":1798813863728},
 {"id":"7d3c9133-0638-48da-909c-ca5558aeb0d6","title":"Untitled session","date":"2026-11-16","start":"22:10","end":"23:12","mins":62,"cat":"College","u":1794850973415},
 {"id":"7db0b3ac-791e-4e8d-8623-8553005fac22","title":"Percentage lecture","date":"2026-12-09","start":"20:37","end":"21:09","mins":32,"cat":"SSC","u":1796830763363},
 {"id":"7dfb496f-57aa-494c-ba30-c9e6da64ddd7","title":"Speed lecture","date":"2026-12-23","start":"13:10","end":"13:30","mins":20,"cat":"SSC","u":1798012809939},
