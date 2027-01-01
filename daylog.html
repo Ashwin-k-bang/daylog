@@ -204,6 +204,17 @@ header{padding-top:calc(10px + env(safe-area-inset-top))}
 @keyframes grow{from{transform:scale(0)}}
 @keyframes fall{to{transform:translate(30px,420px) rotate(420deg);opacity:0}}
 @media(prefers-reduced-motion:reduce){#reward .tree{animation:none}#reward .leaf{display:none}}
+/* ===== Category lands / calendar screen ===== */
+body:not(.cal) #calc,body:not(.cal) #sum,body:not(.cal) #search,body.cal #land,body.cal .cap,body.cal #cats{display:none}
+#landTabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px}
+#landTabs button{flex:none;display:flex;align-items:center;gap:6px;border-radius:99px}
+#landTabs i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+#landTabs button.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 28%,var(--card));font-weight:700}
+#landTabs small{color:var(--mute)}
+#landBox{min-height:360px;height:min(68vh,640px);display:flex;overflow:auto;border-radius:12px;margin-bottom:8px;background:radial-gradient(120% 90% at 50% 0%,#3a2a3f 0%,#1a1220 55%,#0c090d 100%)}
+#landBox svg{display:block;margin:auto;height:auto;flex:none;max-height:100%}
+#landBox.zoom svg{max-height:none}
+@media(max-width:900px){#land{order:2}body:not(.cal) #flt{order:3}#landBox{height:min(52vh,460px);min-height:280px}}
 /* ===== Floating countdown timer: fixed, centred, just above the bottom edge ===== */
 body{padding-bottom:84px}
 #float{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:9;display:flex;align-items:center;gap:6px;padding:6px 8px;background:var(--card);border:1px solid var(--line);border-radius:99px;box-shadow:0 8px 24px #0004;touch-action:manipulation}
@@ -236,7 +247,7 @@ body{padding-bottom:84px}
 <header>
   <h1><img src="icon-192.png" alt="" width="30" height="30">Daylog</h1>
   <span class="sp"></span>
-  <a id="groveLink" href="grove.html">&#127795; Grove</a>
+  <a id="groveLink" href="#calendar">&#128197; Calendar</a>
   <button id="syncb" aria-label="Sync settings">Sync</button>
   
   <details class="menu" id="menu"><summary aria-label="Export and import">&#8943;</summary><div class="mpop"><button id="exJ">Export JSON</button><button id="exC">Export CSV</button><button id="imp">Import</button><input type="file" id="impF" accept=".json,.csv" hidden></div></details>
@@ -263,15 +274,24 @@ body{padding-bottom:84px}
     </section>
     <section class="card" id="flt">
       <div class="row"><button class="pri" id="add">+ Add entry</button><button id="addCat">+ Category</button></div>
+      <div id="search">
       <h3 style="margin:14px 0 8px;font-size:15px">Search and filter</h3>
       <input id="q" placeholder="Search titles" style="width:100%;margin-bottom:8px">
       <div class="row"><select id="fc"></select><button id="clr">Clear</button></div>
       <div class="row" style="margin-top:8px"><input type="date" id="f1" aria-label="From date"><input type="date" id="f2" aria-label="To date"></div>
+      </div>
     </section>
     <section class="card" id="cats"><h3 style="margin:0 0 10px;font-size:15px">Category pages</h3><div id="catlinks"></div></section>
   </div>
 
   <div class="stack">
+    <section class="card" id="land">
+      <div id="landTabs" role="group" aria-label="Choose a category land"></div>
+      <div id="landBox"></div>
+      <div class="note" id="landStats" aria-live="polite"></div>
+      <div class="row" style="margin-top:8px"><button type="button" id="landReplay">Replay growth</button><button type="button" id="landZoom">Zoom in</button></div>
+      <p class="note" style="text-align:center;margin:10px 0 0"><a href="grove.html" style="color:var(--acc)">Tree collection and badges</a></p>
+    </section>
     <section class="card" id="calc">
       <div class="bar">
         <button id="prev" aria-label="Previous">&lsaquo;</button><button id="today">Today</button><button id="next" aria-label="Next">&rsaquo;</button>
@@ -301,7 +321,7 @@ body{padding-bottom:84px}
   <button id="cdGo" class="ic" type="button" aria-label="Start countdown"></button>
 </div>
 
-<dialog id="reward"><div id="rBody"></div><form method="dialog" class="row" style="margin-top:12px"><button type="button" id="rSee">See my grove</button><button class="pri">Keep going</button></form></dialog>
+<dialog id="reward"><div id="rBody"></div><form method="dialog" class="row" style="margin-top:12px"><button type="button" id="rSee">See it on my land</button><button class="pri">Keep going</button></form></dialog>
 
 <dialog id="sdlg">
   <form method="dialog" id="sform">
@@ -335,6 +355,7 @@ body{padding-bottom:84px}
 
 <script src="sync.js?v=7"></script>
 <script src="grove.js?v=1"></script>
+<script src="lands.js?v=1"></script>
 <script>
 /* ===== STATE ===== */
 let entries=[],byDate={},view=localStorage.getItem('dl-view')||(innerWidth<700?'day':'week'),cur=dayShift(new Date());
@@ -343,7 +364,7 @@ async function refresh(){
   entries=await dbAll();byDate={};
   entries.forEach(e=>{(byDate[e.date]??=[]).push(e);if(!cats[e.cat]){cats[e.cat]=PALETTE[Object.keys(cats).length%8];saveCats()}});
   Object.values(byDate).forEach(l=>l.sort((a,b)=>offMin(tmin(a.start))-offMin(tmin(b.start))));
-  fillCats();render();groveToday();
+  fillCats();render();groveToday();drawLand();
 }
 function fillCats(){
   const opts=Object.keys(cats).map(c=>`<option>${esc(c)}</option>`).join('');
@@ -364,7 +385,10 @@ function groveToday(){
   $('#today-g').innerHTML=(last?Grove.svg(last.s):Grove.growing(0))+`<div class="t"><b>${g.streak?'🔥 '+g.streak+'-day streak':'Start a streak today'}</b><div class="note">${fmt(g.today)} of ${fmt(Grove.GOAL)} today</div><div class="b"><i style="width:${Math.min(100,g.today/Grove.GOAL*100)}%"></i></div></div><span aria-hidden="true">›</span>`;
 }
 let growSt='';
-function growPaint(){ // the sapling above the clock while a session runs
+let liveSt='';
+function growPaint(){ // the sapling above the clock and on the category's land while a session runs
+  const lv=timing?$('#tcat').value+((Date.now()-t0)/60000<3?0:(Date.now()-t0)/60000<Grove.MIN?1:2):'';
+  if(lv!==liveSt){liveSt=lv;drawLand()}
   const skip=Grove.SKIP.includes($('#tcat').value),el=$('#grow'),m=timing?(Date.now()-t0)/60000:0;
   const st=!timing||skip?'':m<3?'0':m<Grove.MIN?'1':'2';
   const note=!timing?'':skip?`${$('#tcat').value} does not grow trees.`:m<Grove.MIN?`${Math.ceil(Grove.MIN-m)} min until your tree takes root`:m<90?`Rooted. ${Math.ceil([25,50,90].find(x=>x>m)-m)} min to a grander tree`:'An ancient tree is yours when you stop';
@@ -373,7 +397,9 @@ function growPaint(){ // the sapling above the clock while a session runs
   if(st)el.outerHTML=Grove.growing(m,'tree').replace('<svg class="tree"','<svg id="grow"');
 }
 setInterval(growPaint,1000);
+let rewardCat='';
 function celebrate(entry,all){ // show what the session just earned
+  rewardCat=entry.cat;
   const today=dkey(new Date()),now=Grove.compute(all,today),t=now.trees.find(x=>x.e.id===entry.id);
   if(!t)return;
   const was=Grove.compute(all.filter(e=>e.id!==entry.id),today);
@@ -388,7 +414,7 @@ function celebrate(entry,all){ // show what the session just earned
   if(!$('#reward').open)$('#reward').showModal();
   navigator.vibrate?.([30,60,30,60,80]);
 }
-$('#rSee').onclick=()=>location.href='grove.html';
+$('#rSee').onclick=()=>{$('#reward').close();if(location.hash==='#calendar')location.hash='';pickLand(rewardCat);$('#land').scrollIntoView({behavior:'smooth'})};
 
 /* ===== RANGE / NAVIGATION ===== */
 function range(){
@@ -486,7 +512,7 @@ function makeGal(selId,galId,onPick){
     if(b.dataset.new){const n=addCategory(prompt('New category name'));if(n){fillCats();sel.value=n;onPick&&onPick(n)}return}
     sel.value=b.dataset.c;onPick&&onPick(b.dataset.c)});
 }
-makeGal('tcat','tgal',()=>$('#tcat').onchange());
+makeGal('tcat','tgal',()=>{$('#tcat').onchange();pickLand($('#tcat').value)});
 makeGal('eC','egal');
 
 /* ===== ENTRY EDITOR (used for manual add and for editing/correcting voice entries) ===== */
@@ -698,6 +724,15 @@ $('#view').onclick=ev=>{ // one handler for every clickable thing in the views
   if(ent)openEditor(entries.find(e=>e.id===ent.dataset.id));
   else if(d){ev.preventDefault();cur=parseD(d.dataset.d);view='day';render()}
 };
+/* the calendar is its own screen (daylog.html#calendar), so the phone's back button returns to the lands */
+function screen(){
+  const cal=location.hash==='#calendar',a=$('#groveLink');
+  document.body.classList.toggle('cal',cal);
+  a.href=cal?'#':'#calendar';a.innerHTML=cal?'&larr; Lands':'&#128197; Calendar';
+  scrollTo(0,0);
+}
+addEventListener('hashchange',()=>{screen();render();drawLand()});
+screen();
 document.documentElement.dataset.theme='dark';
 openDB().then(async()=>{await refresh();bootRun();Sync.start(3000)});
 
